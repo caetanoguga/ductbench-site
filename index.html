@@ -99,19 +99,25 @@
     .showcase-wrap {
       margin: 44px auto 0; max-width: 1120px;
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: 20px; padding: 22px; box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+      border-radius: 20px; padding: 24px; box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
       text-align: left;
     }
     .showcase-bar {
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 20px;
+      display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
+      padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 22px;
       flex-wrap: wrap;
     }
-    .preview-left { display: flex; align-items: center; gap: 7px; min-width: 0; }
-    .dot { width: 10px; height: 10px; border-radius: 50%; background: #2c4a6b; flex-shrink: 0; }
-    .preview-url {
-      margin-left: 6px; font-size: 0.8rem; color: var(--accent-soft); font-weight: 600;
-      background: var(--bg); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+    .showcase-title-group { display: flex; flex-direction: column; gap: 3px; }
+    .showcase-kicker {
+      font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em;
+      color: var(--accent-soft); text-transform: uppercase;
+    }
+    .showcase-heading {
+      margin: 0; font-size: clamp(1.2rem, 2.2vw, 1.5rem); font-weight: 800;
+      color: #ffffff; line-height: 1.2;
+    }
+    .showcase-sub {
+      margin: 0; font-size: 0.85rem; color: var(--muted);
     }
     .filter-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
     .filter-btn {
@@ -275,9 +281,10 @@
 
         <div class="showcase-wrap" id="screenshots">
           <div class="showcase-bar">
-            <div class="preview-left">
-              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="preview-url" id="previewHost">ductbench.com</span>
+            <div class="showcase-title-group">
+              <div class="showcase-kicker">PRODUCT TOUR</div>
+              <h2 class="showcase-heading">Inside the DuctBench Workspace</h2>
+              <p class="showcase-sub">Filter by plan or click any screen to inspect at full resolution</p>
             </div>
             <div class="filter-tabs" role="tablist">
               <button type="button" class="filter-btn active" data-filter="all">All Screenshots (8)</button>
@@ -439,20 +446,49 @@
       <div class="container">
         <div class="section-head">
           <h2>How DuctBench Works</h2>
-          <p>Designed to be faster than a cardboard ductulator and simpler than desktop CAD.</p>
+          <p>Built to move smoothly from a 30-second jobsite duct check to a complete, client-ready system layout.</p>
         </div>
         <div class="grid-3">
-          <div class="card">
-            <h3>1. Enter System Airflow</h3>
-            <p>Input your equipment tonnage or total CFM, target friction rate, and duct material in seconds.</p>
+          <div class="card" style="display:flex;flex-direction:column">
+            <span class="tag tag-free" style="align-self:flex-start;margin-bottom:12px">STEP 1 · FIELD CHECK</span>
+            <h3>Size Ducts &amp; Verify Framing Fit</h3>
+            <p style="margin-bottom:14px">
+              Enter your equipment tonnage or total CFM, target friction rate (e.g., 0.08 in. w.g./100ft),
+              and duct material to get instant sizing without a cardboard ductulator.
+            </p>
+            <ul class="feat-list" style="margin:auto 0 0;font-size:0.88rem">
+              <li>Compare round diameters vs. rectangular equivalents</li>
+              <li>Check air velocity (FPM) and static pressure loss</li>
+              <li>Verify joist bay &amp; soffit clearances with R-value insulation</li>
+            </ul>
           </div>
-          <div class="card">
-            <h3>2. Check Framing &amp; Branches</h3>
-            <p>Test rectangular vs. round equivalents against joist depths and lay out room-by-room branch runs.</p>
+
+          <div class="card" style="display:flex;flex-direction:column">
+            <span class="tag tag-pro" style="align-self:flex-start;margin-bottom:12px">STEP 2 · SYSTEM DESIGN</span>
+            <h3>Allocate Room CFM &amp; Lay Out Trunks</h3>
+            <p style="margin-bottom:14px">
+              Turn single-duct calculations into a balanced whole-house distribution plan that your
+              installers can follow step-by-step in the field.
+            </p>
+            <ul class="feat-list" style="margin:auto 0 0;font-size:0.88rem">
+              <li>Assign supply &amp; return airflows room by room</li>
+              <li>Map main trunk reductions and branch takeoffs visually</li>
+              <li>Size every branch run for quiet, balanced registers</li>
+            </ul>
           </div>
-          <div class="card">
-            <h3>3. Save &amp; Export PDF</h3>
-            <p>Save the job to your company account and download a formatted PDF sheet for your install crew or customer.</p>
+
+          <div class="card" style="display:flex;flex-direction:column">
+            <span class="tag tag-pro" style="align-self:flex-start;margin-bottom:12px">STEP 3 · DELIVER &amp; SAVE</span>
+            <h3>Save Jobs &amp; Export Branded PDFs</h3>
+            <p style="margin-bottom:14px">
+              Keep your office estimators and field technicians on the same page with cloud-synced
+              projects and professional documentation.
+            </p>
+            <ul class="feat-list" style="margin:auto 0 0;font-size:0.88rem">
+              <li>Store unlimited jobs in your company Job History</li>
+              <li>Reopen and adjust layouts from phone, tablet, or laptop</li>
+              <li>Download branded PDF submittals for builders &amp; inspectors</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -533,8 +569,6 @@
       document.querySelectorAll('[data-logo]').forEach(function (img) {
         img.src = exactLogo;
       });
-      var bar = document.getElementById('previewHost');
-      if (bar) bar.textContent = host;
 
       var fav = document.getElementById('dbFavicon');
       if (fav) { fav.type = 'image/png'; fav.href = exactLogo; }
