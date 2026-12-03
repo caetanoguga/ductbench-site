@@ -96,16 +96,15 @@
     }
     .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
     .sub-cta { margin-top: 14px; font-size: 0.84rem; color: var(--muted); }
-
-    .preview-wrap {
-      margin: 38px auto 0; max-width: 960px;
+    .showcase-wrap {
+      margin: 44px auto 0; max-width: 1120px;
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: 18px; padding: 18px; box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+      border-radius: 20px; padding: 22px; box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
       text-align: left;
     }
-    .preview-bar {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+    .showcase-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 20px;
       flex-wrap: wrap;
     }
     .preview-left { display: flex; align-items: center; gap: 7px; min-width: 0; }
@@ -113,23 +112,60 @@
     .preview-url {
       margin-left: 6px; font-size: 0.8rem; color: var(--accent-soft); font-weight: 600;
       background: var(--bg); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
-      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
     }
-    .preview-badge {
-      font-size: 0.72rem; font-weight: 700; color: #6ee7b7;
-      background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.3);
-      padding: 3px 10px; border-radius: 999px;
+    .filter-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    .filter-btn {
+      padding: 6px 13px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+      border: 1px solid var(--border); background: var(--bg); color: var(--muted);
+      cursor: pointer; transition: 0.15s ease;
     }
-    .preview-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;
+    .filter-btn.active {
+      background: var(--accent); border-color: var(--accent); color: var(--accent-dark);
     }
-    .stat-card {
+    .shots-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px;
+    }
+    .shot-card {
       background: var(--bg); border: 1px solid var(--border);
-      border-radius: 12px; padding: 16px;
+      border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+      cursor: zoom-in;
     }
-    .stat-label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
-    .stat-val { font-size: 1.4rem; font-weight: 800; color: var(--accent-soft); margin: 4px 0; }
-    .stat-note { font-size: 0.84rem; color: #cbd5e1; }
+    .shot-card:hover { transform: translateY(-3px); border-color: var(--accent-soft); }
+    .shot-frame {
+      aspect-ratio: 16 / 10; background: #060e18;
+      border-bottom: 1px solid var(--border); overflow: hidden; position: relative;
+    }
+    .shot-frame img {
+      width: 100%; height: 100%; object-fit: cover; object-position: top left; display: block;
+    }
+    .shot-meta { padding: 13px 14px; }
+    .shot-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 5px; }
+    .shot-title { font-weight: 750; font-size: 0.95rem; color: #ffffff; }
+    .shot-desc { font-size: 0.82rem; color: var(--muted); margin: 0; line-height: 1.45; }
+
+    .lightbox {
+      position: fixed; inset: 0; z-index: 999; display: none;
+      place-items: center; padding: 18px;
+      background: rgba(4, 10, 18, 0.88); backdrop-filter: blur(6px);
+    }
+    .lightbox.open { display: grid; }
+    .lightbox-box {
+      max-width: 1040px; width: 100%; background: var(--surface);
+      border: 1px solid var(--border); border-radius: 16px; padding: 14px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.7);
+    }
+    .lightbox-head {
+      display: flex; align-items: center; justify-content: space-between;
+      margin-bottom: 10px; gap: 12px;
+    }
+    .lightbox-close {
+      background: var(--bg); border: 1px solid var(--border); color: var(--text);
+      border-radius: 8px; padding: 6px 12px; font-weight: 700; cursor: pointer;
+    }
+    .lightbox-box img {
+      width: 100%; max-height: 78vh; object-fit: contain; border-radius: 10px; display: block;
+    }
 
     section { padding: 56px 0; }
     .section-head { text-align: center; max-width: 680px; margin: 0 auto 36px; }
@@ -144,8 +180,8 @@
     .card h3 { margin: 0 0 8px; font-size: 1.12rem; }
     .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
     .tag {
-      display: inline-block; font-size: 0.72rem; font-weight: 700;
-      padding: 3px 9px; border-radius: 6px; margin-bottom: 12px;
+      display: inline-block; font-size: 0.68rem; font-weight: 700;
+      padding: 2px 7px; border-radius: 6px; letter-spacing: 0.03em; flex-shrink: 0;
     }
     .tag-free { background: rgba(52, 211, 153, 0.14); color: #6ee7b7; border: 1px solid rgba(52, 211, 153, 0.3); }
     .tag-pro { background: rgba(56, 189, 248, 0.14); color: var(--accent-soft); border: 1px solid rgba(56, 189, 248, 0.35); }
@@ -189,8 +225,8 @@
       .hero { padding: 14px 0 40px; }
       .hero-cta { flex-direction: column; }
       .hero-cta .btn { width: 100%; }
-      .preview-wrap { padding: 14px; border-radius: 14px; }
-      .preview-grid, .grid-3, .pricing-grid { grid-template-columns: 1fr; }
+      .showcase-wrap { padding: 14px; border-radius: 14px; }
+      .shots-grid, .grid-3, .pricing-grid { grid-template-columns: 1fr; }
       section { padding: 44px 0; }
       .foot-row { flex-direction: column; text-align: center; }
     }
@@ -208,8 +244,8 @@
         </div>
       </a>
       <nav class="nav-links">
+        <a href="#screenshots">Screenshots</a>
         <a href="#features">Features</a>
-        <a href="#workflow">How It Works</a>
         <a href="#pricing">Pricing</a>
       </nav>
       <div class="nav-actions">
@@ -233,39 +269,131 @@
         </p>
         <div class="hero-cta">
           <a href="#" data-app="1" class="btn btn-primary btn-lg">Start Free — No Credit Card</a>
-          <a href="#features" class="btn btn-outline btn-lg">Explore Features</a>
+          <a href="#screenshots" class="btn btn-outline btn-lg">See App Screenshots</a>
         </div>
         <div class="sub-cta">Free forever for field duct sizing &amp; clearance checks · 7-day free trial on Pro</div>
 
-        <div class="preview-wrap">
-          <div class="preview-bar">
+        <div class="showcase-wrap" id="screenshots">
+          <div class="showcase-bar">
             <div class="preview-left">
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
               <span class="preview-url" id="previewHost">ductbench.com</span>
             </div>
-            <span class="preview-badge">LIVE WORKSPACE PREVIEW</span>
+            <div class="filter-tabs" role="tablist">
+              <button type="button" class="filter-btn active" data-filter="all">All Screenshots (8)</button>
+              <button type="button" class="filter-btn" data-filter="free">Free Tier (3)</button>
+              <button type="button" class="filter-btn" data-filter="pro">Pro Plan (5)</button>
+            </div>
           </div>
-          <div class="preview-grid">
-            <div class="stat-card">
-              <div class="stat-label">Supply Trunk Sizing</div>
-              <div class="stat-val">16" × 8" Rect</div>
-              <div class="stat-note">1,200 CFM · 0.08 in. w.g./100ft · 785 FPM</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-label">Joist Bay Clearance</div>
-              <div class="stat-val">PASS · 1.5" Clear</div>
-              <div class="stat-note">Fits 14.5" framing bay with R-8 insulation</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-label">Branch Takeoffs</div>
-              <div class="stat-val">8 Runs Balanced</div>
-              <div class="stat-note">Auto-sized 6" &amp; 7" round branches by room CFM</div>
-            </div>
+
+          <div class="shots-grid" id="shotsGrid">
+            <article class="shot-card" data-tier="free" data-title="1. Duct Sizing Calculator (Free Tier)">
+              <div class="shot-frame">
+                <img src="/shot-free-1.png" alt="DuctBench Duct Sizing Calculator" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">1. Duct Sizing</span>
+                  <span class="tag tag-free">FREE</span>
+                </div>
+                <p class="shot-desc">Calculate round and rectangular duct dimensions from CFM and friction rate with live velocity checks.</p>
+              </div>
+            </article>
+
+            <article class="shot-card" data-tier="free" data-title="2. Duct Check &amp; Equivalent Size (Free Tier)">
+              <div class="shot-frame">
+                <img src="/shot-free-2.png" alt="DuctBench Duct Check" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">2. Duct Check</span>
+                  <span class="tag tag-free">FREE</span>
+                </div>
+                <p class="shot-desc">Verify existing duct airflow capacity, static pressure loss, and equivalent rectangular sizes.</p>
+              </div>
+            </article>
+
+            <article class="shot-card" data-tier="free" data-title="3. Joist Bay Fit Check (Free Tier)">
+              <div class="shot-frame">
+                <img src="/shot-free-3.png" alt="DuctBench Joist Bay Fit" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">3. Joist Bay Fit</span>
+                  <span class="tag tag-free">FREE</span>
+                </div>
+                <p class="shot-desc">Check whether insulated ducts fit inside framing joist bays and soffits before cutting metal.</p>
+              </div>
+            </article>
+
+            <article class="shot-card" data-tier="pro" data-title="4. Whole-House Room Airflow &amp; Loads (Pro)">
+              <div class="shot-frame">
+                <img src="/shot-pro-1.png" alt="DuctBench Pro Room Airflow" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">4. Room-by-Room Airflow</span>
+                  <span class="tag tag-pro">PRO</span>
+                </div>
+                <p class="shot-desc">Allocate supply and return CFM across every room and balance register airflows.</p>
+              </div>
+            </article>
+
+            <article class="shot-card" data-tier="pro" data-title="5. Trunk &amp; Branch Duct Layout (Pro)">
+              <div class="shot-frame">
+                <img src="/shot-pro-2.png" alt="DuctBench Pro Duct Layout" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">5. Trunk &amp; Branch Layout</span>
+                  <span class="tag tag-pro">PRO</span>
+                </div>
+                <p class="shot-desc">Visual trunk reductions and branch takeoffs engineered for clean field installation.</p>
+              </div>
+            </article>
+
+            <article class="shot-card" data-tier="pro" data-title="6. System Static &amp; Branch Schedule (Pro)">
+              <div class="shot-frame">
+                <img src="/shot-pro-3.png" alt="DuctBench Pro System Schedule" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">6. System &amp; Branch Schedule</span>
+                  <span class="tag tag-pro">PRO</span>
+                </div>
+                <p class="shot-desc">Complete run-by-run sizing schedule, damper balance notes, and static pressure totals.</p>
+              </div>
+            </article>
+
+            <article class="shot-card" data-tier="pro" data-title="7. Cloud Job History &amp; Team Workspace (Pro)">
+              <div class="shot-frame">
+                <img src="/shot-pro-4.png" alt="DuctBench Pro Job History" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">7. Cloud Job History</span>
+                  <span class="tag tag-pro">PRO</span>
+                </div>
+                <p class="shot-desc">Save residential and light-commercial jobs and reopen them from office or jobsite.</p>
+              </div>
+            </article>
+
+            <article class="shot-card" data-tier="pro" data-title="8. Branded PDF Engineering Reports (Pro)">
+              <div class="shot-frame">
+                <img src="/shot-pro-5.png" alt="DuctBench Pro Branded PDF Reports" loading="lazy" />
+              </div>
+              <div class="shot-meta">
+                <div class="shot-top">
+                  <span class="shot-title">8. Branded PDF Reports</span>
+                  <span class="tag tag-pro">PRO</span>
+                </div>
+                <p class="shot-desc">Export client-ready engineering submittals with your company name and logo.</p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
-
     <section id="features">
       <div class="container">
         <div class="section-head">
@@ -274,38 +402,39 @@
         </div>
         <div class="grid-3">
           <div class="card">
-            <span class="tag tag-free">FREE TIER</span>
+            <span class="tag tag-free" style="margin-bottom:12px">FREE TIER</span>
             <h3>Instant Duct Sizing</h3>
             <p>Calculate round and rectangular duct dimensions from CFM and friction rate with real-time velocity and static pressure feedback.</p>
           </div>
           <div class="card">
-            <span class="tag tag-free">FREE TIER</span>
+            <span class="tag tag-free" style="margin-bottom:12px">FREE TIER</span>
             <h3>Duct Fit &amp; Joist Bay Checks</h3>
             <p>Verify whether insulated round or rectangular trunks fit tight joist bays and soffits before cutting metal on site.</p>
           </div>
           <div class="card">
-            <span class="tag tag-pro">PRO PLAN</span>
+            <span class="tag tag-pro" style="margin-bottom:12px">PRO PLAN</span>
             <h3>Room-by-Room Airflow</h3>
             <p>Allocate supply and return CFM across every room in the home and balance register velocities automatically.</p>
           </div>
           <div class="card">
-            <span class="tag tag-pro">PRO PLAN</span>
+            <span class="tag tag-pro" style="margin-bottom:12px">PRO PLAN</span>
             <h3>Trunk &amp; Branch Layouts</h3>
             <p>Map out main trunks, reductions, and branch takeoffs visually so installers build exactly what was engineered.</p>
           </div>
           <div class="card">
-            <span class="tag tag-pro">PRO PLAN</span>
+            <span class="tag tag-pro" style="margin-bottom:12px">PRO PLAN</span>
             <h3>Cloud Job History</h3>
             <p>Save every residential and light-commercial job to your company workspace and revisit calculations from office or truck.</p>
           </div>
           <div class="card">
-            <span class="tag tag-pro">PRO PLAN</span>
+            <span class="tag tag-pro" style="margin-bottom:12px">PRO PLAN</span>
             <h3>Branded PDF Submittals</h3>
             <p>Export clean, professional engineering summaries with your HVAC company details for homeowners, builders, and inspectors.</p>
           </div>
         </div>
       </div>
     </section>
+
     <section id="workflow">
       <div class="container">
         <div class="section-head">
@@ -337,7 +466,7 @@
         </div>
         <div class="pricing-grid">
           <div class="price-card">
-            <span class="tag tag-free" style="align-self:flex-start">FREE FOREVER</span>
+            <span class="tag tag-free" style="align-self:flex-start;margin-bottom:12px">FREE FOREVER</span>
             <h3>Field Starter</h3>
             <div class="price">$0 <span>/ month</span></div>
             <p style="color:var(--muted);font-size:0.92rem;margin:0">Essential calculators for quick on-site sizing and clearance checks.</p>
@@ -351,7 +480,7 @@
           </div>
 
           <div class="price-card featured">
-            <span class="tag tag-pro" style="align-self:flex-start">7-DAY FREE TRIAL</span>
+            <span class="tag tag-pro" style="align-self:flex-start;margin-bottom:12px">7-DAY FREE TRIAL</span>
             <h3>DuctBench Pro</h3>
             <div class="price">$19 <span>/ month · or $190/yr (2 months free)</span></div>
             <p style="color:var(--muted);font-size:0.92rem;margin:0">Complete duct layout, saved jobs, and branded PDF reports.</p>
@@ -368,7 +497,6 @@
       </div>
     </section>
   </main>
-
   <footer>
     <div class="container foot-row">
       <div class="brand">
@@ -382,6 +510,16 @@
       <div><a href="#" data-app="1" style="color:var(--accent-soft);font-weight:600">Open App →</a></div>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-box">
+      <div class="lightbox-head">
+        <strong id="lightboxTitle" style="color:#fff">Screenshot</strong>
+        <button type="button" class="lightbox-close" id="lightboxClose">Close ✕</button>
+      </div>
+      <img id="lightboxImg" src="" alt="DuctBench App Screenshot" />
+    </div>
+  </div>
 
   <script>
     (function () {
@@ -402,6 +540,35 @@
       if (fav) { fav.type = 'image/png'; fav.href = exactLogo; }
       var touch = document.getElementById('dbTouchIcon');
       if (touch) touch.href = exactLogo;
+
+      document.querySelectorAll('.filter-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.filter-btn').forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var f = btn.getAttribute('data-filter');
+          document.querySelectorAll('.shot-card').forEach(function (card) {
+            card.style.display = (f === 'all' || card.getAttribute('data-tier') === f) ? 'flex' : 'none';
+          });
+        });
+      });
+
+      var lb = document.getElementById('lightbox');
+      var lbImg = document.getElementById('lightboxImg');
+      var lbTitle = document.getElementById('lightboxTitle');
+      document.querySelectorAll('.shot-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          var img = card.querySelector('img');
+          if (!img || !lb) return;
+          lbImg.src = img.src;
+          lbTitle.textContent = card.getAttribute('data-title') || 'DuctBench Preview';
+          lb.classList.add('open');
+        });
+      });
+      var closeLb = function () { if (lb) lb.classList.remove('open'); };
+      var closeBtn = document.getElementById('lightboxClose');
+      if (closeBtn) closeBtn.addEventListener('click', closeLb);
+      if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
 
       var wm = document.getElementById('heroWordmark');
       if (wm) {
