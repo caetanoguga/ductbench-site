@@ -72,9 +72,9 @@
     .btn-outline:hover { border-color: var(--accent-soft); }
     .btn-lg { min-height: 50px; padding: 14px 24px; font-size: 1.05rem; border-radius: 12px; }
 
-    .hero { padding: 44px 0 52px; text-align: center; }
+    .hero { padding: 20px 0 52px; text-align: center; }
     .hero-wordmark-wrap {
-      display: flex; justify-content: center; margin: 0 auto 14px;
+      display: flex; justify-content: center; margin: 0 auto 12px;
     }
     .hero-wordmark {
       width: min(460px, 88vw); height: auto; display: block;
@@ -186,7 +186,7 @@
       .brand-sub { font-size: 0.72rem; }
       .nav-login { display: none; }
       .nav-launch { padding: 8px 14px; font-size: 0.88rem; min-height: 40px; }
-      .hero { padding: 32px 0 44px; }
+      .hero { padding: 14px 0 40px; }
       .hero-cta { flex-direction: column; }
       .hero-cta .btn { width: 100%; }
       .preview-wrap { padding: 14px; border-radius: 14px; }
@@ -405,7 +405,7 @@
 
       var wm = document.getElementById('heroWordmark');
       if (wm) {
-        var stripWhite = function () {
+        var stripAndCrop = function () {
           try {
             var w = wm.naturalWidth, h = wm.naturalHeight;
             if (!w || !h) return;
@@ -415,19 +415,34 @@
             ctx.drawImage(wm, 0, 0);
             var imgData = ctx.getImageData(0, 0, w, h);
             var d = imgData.data;
-            for (var i = 0; i < d.length; i += 4) {
-              var r = d[i], g = d[i + 1], b = d[i + 2];
-              var minC = Math.min(r, g, b);
-              if (minC > 220 && Math.max(r, g, b) - minC < 18) {
-                d[i + 3] = minC > 242 ? 0 : Math.round((242 - minC) * (255 / 22));
+            var minX = w, minY = h, maxX = 0, maxY = 0;
+            for (var y = 0; y < h; y++) {
+              for (var x = 0; x < w; x++) {
+                var i = (y * w + x) * 4;
+                var r = d[i], g = d[i + 1], b = d[i + 2];
+                var minC = Math.min(r, g, b);
+                if (minC > 220 && Math.max(r, g, b) - minC < 18) {
+                  d[i + 3] = minC > 242 ? 0 : Math.round((242 - minC) * (255 / 22));
+                }
+                if (d[i + 3] > 20) {
+                  if (x < minX) minX = x;
+                  if (x > maxX) maxX = x;
+                  if (y < minY) minY = y;
+                  if (y > maxY) maxY = y;
+                }
               }
             }
             ctx.putImageData(imgData, 0, 0);
+            var cw = Math.max(1, maxX - minX + 1);
+            var ch = Math.max(1, maxY - minY + 1);
+            var out = document.createElement('canvas');
+            out.width = cw; out.height = ch;
+            out.getContext('2d').drawImage(cv, minX, minY, cw, ch, 0, 0, cw, ch);
             wm.onload = null;
-            wm.src = cv.toDataURL('image/png');
+            wm.src = out.toDataURL('image/png');
           } catch (e) {}
         };
-        if (wm.complete) stripWhite(); else wm.onload = stripWhite;
+        if (wm.complete) stripAndCrop(); else wm.onload = stripAndCrop;
       }
     })();
   </script>
