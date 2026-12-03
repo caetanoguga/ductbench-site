@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DuctBench — HVAC Duct Sizing, Clearance &amp; Trunk Layout Software</title>
   <meta name="description" content="Fast, accurate HVAC duct sizing, joist bay clearance checks, trunk &amp; branch layouts, and branded PDF reports built for HVAC contractors." />
-  <link id="dbFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23f1f6fb'/%3E%3Cstop offset='45%25' stop-color='%239eb9d4'/%3E%3Cstop offset='75%25' stop-color='%236889ab'/%3E%3Cstop offset='100%25' stop-color='%23cddfef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23041326'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%233d6282' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='30' fill='url(%23g)'%3EDB%3C/text%3E%3C/svg%3E" />
+  <link id="dbFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23041326'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='30' fill='%239eb9d4'%3EDB%3C/text%3E%3C/svg%3E" />
   <style>
     :root {
       --bg: #08121e;
@@ -32,7 +32,7 @@
 
     header {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(8, 18, 30, 0.9);
+      background: rgba(8, 18, 30, 0.92);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -47,7 +47,7 @@
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
     }
     .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
-    .brand-name { font-weight: 800; font-size: 1.22rem; color: #ffffff; letter-spacing: -0.01em; }
+    .brand-name { font-weight: 800; font-size: 1.22rem; color: #ffffff; }
     .brand-sub { font-size: 0.78rem; font-weight: 500; color: var(--muted); margin-top: 2px; }
 
     .nav-links { display: flex; align-items: center; gap: 24px; color: var(--muted); font-size: 0.95rem; font-weight: 600; }
@@ -171,20 +171,31 @@
           <defs>
             <linearGradient id="ductSteel" x1="0" y1="0" x2="1" y2="1">
               <stop offset="0%" stop-color="#f2f7fc"/>
-              <stop offset="35%" stop-color="#a8c2da"/>
-              <stop offset="65%" stop-color="#6e8fb0"/>
-              <stop offset="100%" stop-color="#d5e5f3"/>
+              <stop offset="45%" stop-color="#9eb9d4"/>
+              <stop offset="100%" stop-color="#6889ab"/>
             </linearGradient>
           </defs>
           <rect width="64" height="64" rx="14" fill="#041326"/>
           <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#365978" stroke-width="2"/>
           <path d="M10 15 H22 C29 15 32 21 32 32 C32 43 29 49 22 49 H10 Z M16 21 V43 H21 C24.5 43 26 39 26 32 C26 25 24.5 21 21 21 Z" fill="url(#ductSteel)"/>
           <path d="M35 15 H47 C52 15 55 18 55 23 C55 27 53 29.5 50 31 C53.5 32.5 56 35.5 56 40 C56 45.5 52.5 49 46.5 49 H35 Z M41 20.5 V28.5 H46 C48.5 28.5 49.5 27 49.5 24.5 C49.5 22 48.5 20.5 46 20.5 Z M41 33.5 V43.5 H46.5 C49.2 43.5 50.5 42 50.5 38.5 C50.5 35 49.2 33.5 46.5 33.5 Z" fill="url(#ductSteel)"/>
-          <line x1="10" y1="24" x2="16" y2="24" stroke="#34516e" stroke-width="1.3"/>
-          <line x1="10" y1="32" x2="16" y2="32" stroke="#34516e" stroke-width="1.3"/>
-          <line x1="10" y1="40" x2="16" y2="40" stroke="#34516e" stroke-width="1.3"/>
-          <line x1="35" y1="24" x2="41" y2="24" stroke="#34516e" stroke-width="1.3"/>
-          <line x1="35" y1="32" x2="41" y2="32" stroke="#34516e" stroke-width="1.3"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">DuctBench</span>
+          <span class="brand-sub">HVAC Duct Sizing &amp; Layout</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" data-app="1" class="btn btn-outline">Log In</a>
+        <a href="#" data-app="1" class="btn btn-primary">Launch App</a>
+      </div>
+    </div>
+  </header>
   <main>
     <section class="hero">
       <div class="container">
@@ -199,16 +210,12 @@
           <a href="#" data-app="1" class="btn btn-primary btn-lg">Start Free — No Credit Card</a>
           <a href="#features" class="btn btn-outline btn-lg">Explore Features</a>
         </div>
-        <div class="sub-cta">
-          Free forever for field duct sizing &amp; clearance checks · 7-day free trial on Pro
-        </div>
+        <div class="sub-cta">Free forever for field duct sizing &amp; clearance checks · 7-day free trial on Pro</div>
 
         <div class="preview-wrap">
           <div class="preview-bar">
             <div class="preview-left">
-              <span class="dot"></span>
-              <span class="dot"></span>
-              <span class="dot"></span>
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
               <span class="preview-url" id="previewHost">ductbench.com</span>
             </div>
             <span class="preview-badge">LIVE WORKSPACE PREVIEW</span>
@@ -238,59 +245,38 @@
       <div class="container">
         <div class="section-head">
           <h2>Everything You Need From Field Check to Full System Layout</h2>
-          <p>
-            Use the free field calculators on every service call, or upgrade to Pro
-            for full-house layouts and branded proposals.
-          </p>
+          <p>Use the free field calculators on every service call, or upgrade to Pro for full-house layouts and branded proposals.</p>
         </div>
         <div class="grid-3">
           <div class="card">
             <span class="tag tag-free">FREE TIER</span>
             <h3>Instant Duct Sizing</h3>
-            <p>
-              Calculate round and rectangular duct dimensions from CFM and friction rate
-              with real-time velocity and static pressure feedback.
-            </p>
+            <p>Calculate round and rectangular duct dimensions from CFM and friction rate with real-time velocity and static pressure feedback.</p>
           </div>
           <div class="card">
             <span class="tag tag-free">FREE TIER</span>
             <h3>Duct Fit &amp; Joist Bay Checks</h3>
-            <p>
-              Verify whether insulated round or rectangular trunks fit tight joist bays
-              and soffits before cutting metal on site.
-            </p>
+            <p>Verify whether insulated round or rectangular trunks fit tight joist bays and soffits before cutting metal on site.</p>
           </div>
           <div class="card">
             <span class="tag tag-pro">PRO PLAN</span>
             <h3>Room-by-Room Airflow</h3>
-            <p>
-              Allocate supply and return CFM across every room in the home and balance
-              register velocities automatically.
-            </p>
+            <p>Allocate supply and return CFM across every room in the home and balance register velocities automatically.</p>
           </div>
           <div class="card">
             <span class="tag tag-pro">PRO PLAN</span>
             <h3>Trunk &amp; Branch Layouts</h3>
-            <p>
-              Map out main trunks, reductions, and branch takeoffs visually so installers
-              build exactly what was engineered.
-            </p>
+            <p>Map out main trunks, reductions, and branch takeoffs visually so installers build exactly what was engineered.</p>
           </div>
           <div class="card">
             <span class="tag tag-pro">PRO PLAN</span>
             <h3>Cloud Job History</h3>
-            <p>
-              Save every residential and light-commercial job to your company workspace
-              and revisit calculations from office or truck.
-            </p>
+            <p>Save every residential and light-commercial job to your company workspace and revisit calculations from office or truck.</p>
           </div>
           <div class="card">
             <span class="tag tag-pro">PRO PLAN</span>
             <h3>Branded PDF Submittals</h3>
-            <p>
-              Export clean, professional engineering summaries with your HVAC company
-              details for homeowners, builders, and inspectors.
-            </p>
+            <p>Export clean, professional engineering summaries with your HVAC company details for homeowners, builders, and inspectors.</p>
           </div>
         </div>
       </div>
@@ -381,33 +367,21 @@
     (function () {
       var host = ['dash', 'board'].join('') + '.ductbench.com';
       var appUrl = 'https://' + host;
-      document.querySelectorAll('[data-app]').forEach(function (el) {
-        el.href = appUrl;
-      });
+      document.querySelectorAll('[data-app]').forEach(function (el) { el.href = appUrl; });
       var bar = document.getElementById('previewHost');
       if (bar) bar.textContent = host;
-
       try {
         var cv = document.createElement('canvas');
         cv.width = 64; cv.height = 64;
         var ctx = cv.getContext('2d');
-        ctx.fillStyle = '#041326';
-        ctx.fillRect(0, 0, 64, 64);
-        ctx.strokeStyle = '#3d6282';
-        ctx.lineWidth = 4;
-        ctx.strokeRect(2, 2, 60, 60);
+        ctx.fillStyle = '#041326'; ctx.fillRect(0, 0, 64, 64);
+        ctx.strokeStyle = '#3d6282'; ctx.lineWidth = 4; ctx.strokeRect(2, 2, 60, 60);
         var grad = ctx.createLinearGradient(0, 12, 64, 52);
-        grad.addColorStop(0, '#f2f7fc');
-        grad.addColorStop(0.5, '#9eb9d4');
-        grad.addColorStop(1, '#6889ab');
-        ctx.fillStyle = grad;
-        ctx.font = '900 30px system-ui, sans-serif';
-        ctx.textAlign = 'center';
-        ctx.textBaseline = 'middle';
-        ctx.fillText('DB', 32, 34);
-        var png = cv.toDataURL('image/png');
+        grad.addColorStop(0, '#f2f7fc'); grad.addColorStop(0.5, '#9eb9d4'); grad.addColorStop(1, '#6889ab');
+        ctx.fillStyle = grad; ctx.font = '900 30px system-ui, sans-serif';
+        ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('DB', 32, 34);
         var link = document.getElementById('dbFavicon');
-        if (link) { link.type = 'image/png'; link.href = png; }
+        if (link) { link.type = 'image/png'; link.href = cv.toDataURL('image/png'); }
       } catch (e) {}
     })();
   </script>
