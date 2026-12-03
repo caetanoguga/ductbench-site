@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>DuctBench — HVAC Duct Sizing, Clearance &amp; Trunk Layout Software</title>
   <meta name="description" content="Fast, accurate HVAC duct sizing, joist bay clearance checks, trunk &amp; branch layouts, and branded PDF reports built for HVAC contractors." />
-  <link id="dbFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23041326'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='900' font-size='30' fill='%239eb9d4'%3EDB%3C/text%3E%3C/svg%3E" />
+  <link id="dbFavicon" rel="icon" type="image/png" href="/logo.png" />
+  <link id="dbTouchIcon" rel="apple-touch-icon" href="/logo.png" />
   <style>
     :root {
       --bg: #08121e;
@@ -43,7 +44,8 @@
     .brand { display: flex; align-items: center; gap: 12px; }
     .brand-logo {
       width: 44px; height: 44px; border-radius: 10px;
-      flex-shrink: 0; display: block;
+      object-fit: cover; flex-shrink: 0; display: block;
+      border: 1px solid rgba(121, 213, 238, 0.25);
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
     }
     .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
@@ -167,19 +169,7 @@
   <header>
     <div class="container nav">
       <a href="#" class="brand">
-        <svg class="brand-logo" viewBox="0 0 64 64" xmlns="http://w3.org" role="img" aria-label="DuctBench Logo">
-          <defs>
-            <linearGradient id="ductSteel" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#f2f7fc"/>
-              <stop offset="45%" stop-color="#9eb9d4"/>
-              <stop offset="100%" stop-color="#6889ab"/>
-            </linearGradient>
-          </defs>
-          <rect width="64" height="64" rx="14" fill="#041326"/>
-          <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#365978" stroke-width="2"/>
-          <path d="M10 15 H22 C29 15 32 21 32 32 C32 43 29 49 22 49 H10 Z M16 21 V43 H21 C24.5 43 26 39 26 32 C26 25 24.5 21 21 21 Z" fill="url(#ductSteel)"/>
-          <path d="M35 15 H47 C52 15 55 18 55 23 C55 27 53 29.5 50 31 C53.5 32.5 56 35.5 56 40 C56 45.5 52.5 49 46.5 49 H35 Z M41 20.5 V28.5 H46 C48.5 28.5 49.5 27 49.5 24.5 C49.5 22 48.5 20.5 46 20.5 Z M41 33.5 V43.5 H46.5 C49.2 43.5 50.5 42 50.5 38.5 C50.5 35 49.2 33.5 46.5 33.5 Z" fill="url(#ductSteel)"/>
-        </svg>
+        <img src="/logo.png" data-logo="1" alt="DuctBench Logo" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name">DuctBench</span>
           <span class="brand-sub">HVAC Duct Sizing &amp; Layout</span>
@@ -347,12 +337,7 @@
   <footer>
     <div class="container foot-row">
       <div class="brand">
-        <svg class="brand-logo" viewBox="0 0 64 64" xmlns="http://w3.org" role="img" aria-label="DuctBench Logo">
-          <rect width="64" height="64" rx="14" fill="#041326"/>
-          <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#365978" stroke-width="2"/>
-          <path d="M10 15 H22 C29 15 32 21 32 32 C32 43 29 49 22 49 H10 Z M16 21 V43 H21 C24.5 43 26 39 26 32 C26 25 24.5 21 21 21 Z" fill="url(#ductSteel)"/>
-          <path d="M35 15 H47 C52 15 55 18 55 23 C55 27 53 29.5 50 31 C53.5 32.5 56 35.5 56 40 C56 45.5 52.5 49 46.5 49 H35 Z M41 20.5 V28.5 H46 C48.5 28.5 49.5 27 49.5 24.5 C49.5 22 48.5 20.5 46 20.5 Z M41 33.5 V43.5 H46.5 C49.2 43.5 50.5 42 50.5 38.5 C50.5 35 49.2 33.5 46.5 33.5 Z" fill="url(#ductSteel)"/>
-        </svg>
+        <img src="/logo.png" data-logo="1" alt="DuctBench Logo" class="brand-logo" />
         <div class="brand-text">
           <span class="brand-name">DuctBench</span>
           <span class="brand-sub">HVAC Duct Sizing &amp; Layout</span>
@@ -367,22 +352,21 @@
     (function () {
       var host = ['dash', 'board'].join('') + '.ductbench.com';
       var appUrl = 'https://' + host;
-      document.querySelectorAll('[data-app]').forEach(function (el) { el.href = appUrl; });
+      var exactLogo = appUrl + '/ductbench-logo.png';
+
+      document.querySelectorAll('[data-app]').forEach(function (el) {
+        el.href = appUrl;
+      });
+      document.querySelectorAll('[data-logo]').forEach(function (img) {
+        img.src = exactLogo;
+      });
       var bar = document.getElementById('previewHost');
       if (bar) bar.textContent = host;
-      try {
-        var cv = document.createElement('canvas');
-        cv.width = 64; cv.height = 64;
-        var ctx = cv.getContext('2d');
-        ctx.fillStyle = '#041326'; ctx.fillRect(0, 0, 64, 64);
-        ctx.strokeStyle = '#3d6282'; ctx.lineWidth = 4; ctx.strokeRect(2, 2, 60, 60);
-        var grad = ctx.createLinearGradient(0, 12, 64, 52);
-        grad.addColorStop(0, '#f2f7fc'); grad.addColorStop(0.5, '#9eb9d4'); grad.addColorStop(1, '#6889ab');
-        ctx.fillStyle = grad; ctx.font = '900 30px system-ui, sans-serif';
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('DB', 32, 34);
-        var link = document.getElementById('dbFavicon');
-        if (link) { link.type = 'image/png'; link.href = cv.toDataURL('image/png'); }
-      } catch (e) {}
+
+      var fav = document.getElementById('dbFavicon');
+      if (fav) { fav.type = 'image/png'; fav.href = exactLogo; }
+      var touch = document.getElementById('dbTouchIcon');
+      if (touch) touch.href = exactLogo;
     })();
   </script>
 
