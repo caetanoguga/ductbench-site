@@ -84,3 +84,23 @@ header{background:#071c37}
 #guides h2 .guide-icon{width:1.25em;height:1.25em;color:#081831}
 #guides .guide-links a{display:grid;grid-template-columns:1.55rem minmax(0,1fr) auto;gap:clamp(.5rem,1.3vw,1.1rem)}
 #guides .guide-links .guide-icon{color:#14599f}
+#features .feature-label > span[aria-hidden="true"] {
+  display: inline-block;
+  flex: 0 0 26px;
+  width: 26px;
+  height: 26px;
+  font-size: 0;
+  background: center / contain no-repeat;
+}
+
+#features .feature-row > a:nth-child(1) .feature-label > span {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23145da4' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M3 21v-4A14 14 0 0 1 17 3h4v7h-4a7 7 0 0 0-7 7v4H3Zm0-4h7m7-14v7'/%3E%3C/svg%3E");
+}
+
+#features .feature-row > a:nth-child(2) .feature-label > span {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23145da4' stroke-width='1.7' stroke-linecap='round'%3E%3Cpath d='M3 8h10a2.5 2.5 0 1 0-2.5-2.5M2 12h17a2.5 2.5 0 1 0-2.5-2.5M4 16h10a2.5 2.5 0 1 1-2.5 2.5'/%3E%3C/svg%3E");
+}
+
+#features .feature-row > a:nth-child(3) .feature-label > span {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23145da4' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 0v5h5M8.5 12h7m-7 4h7'/%3E%3C/svg%3E");
+}
