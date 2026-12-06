@@ -11,14 +11,22 @@ header{background:#071c37}
 .hero p{margin:0 0 32px;color:#d4e2f1;font-size:clamp(1.05rem,2vw,1.6rem)}
 .hero-cta{justify-content:flex-start}
 .hero-cta .btn-outline{border-color:#ecf5ff;background:transparent}
-.devices{position:relative;min-width:0;padding:0 12% 12px 0;margin:0}
-.screen,.phone{background:#f7f5ef;border:2px solid #b9c7d5;box-shadow:0 15px 32px #0007;overflow:hidden}
-.screen{border-radius:20px;padding:11px;background:#101822}
-.screen-crop{display:block;overflow:hidden;aspect-ratio:1.29;background:#f7f5ef}
-.screen-crop img{display:block;width:100%;max-width:none;margin-top:-43%}
-.device-base{display:block;margin:0 -5%;height:12px;border-radius:0 0 60% 60%;background:linear-gradient(#becad8,#5b6c80)}
-.phone{position:absolute;right:0;bottom:0;width:28%;border:4px solid #1a2532;border-radius:clamp(12px,2vw,28px);aspect-ratio:.54;outline:1px solid #b9c7d5}
-.phone img{display:block;width:150%;max-width:none;margin-left:-25%}
+.devices{position:relative;min-width:0;padding:0 19% 16px 0;margin:0}
+.screen{position:relative;border:1px solid #bdcbd8;border-bottom:0;border-radius:21px 21px 4px 4px;padding:15px 9px 13px;background:linear-gradient(155deg,#212c3a,#080f18 45%);box-shadow:0 14px 30px #0006}
+.screen::before{content:"";position:absolute;left:50%;top:5px;width:5px;height:5px;border-radius:50%;background:#435a70}
+.screen-crop{overflow:hidden;aspect-ratio:1.43;background:#f7f5ef;border-radius:4px}
+.screen-crop img{display:block;width:100%;height:auto;max-width:none;margin-top:-43%}
+.device-base{position:relative;display:block;margin:0 -5%;height:14px;border-radius:2px 2px 55% 55% / 2px 2px 70% 70%;background:linear-gradient(#d9e1e8,#8999ab 40%,#3a4a5c);box-shadow:0 10px 18px #0008}
+.device-base::before{content:"";display:block;width:18%;height:5px;margin:auto;border-radius:0 0 6px 6px;background:#4b596b}
+.phone{position:absolute;right:0;bottom:0;width:23%;aspect-ratio:.495;padding:5px;border:1px solid #a5b5c4;border-radius:clamp(15px,2.3vw,34px);background:#080e17;box-shadow:0 12px 28px #0009}
+.phone-display{position:relative;height:100%;overflow:hidden;border-radius:inherit;background:#f7f5ef;padding-top:13%}
+.phone-display::before{content:"";position:absolute;z-index:1;left:34%;top:3%;width:32%;height:3%;background:#101723;border-radius:10px}
+.phone-display::after{content:"";position:absolute;left:35%;bottom:2%;width:30%;height:2px;background:#243147;border-radius:10px}
+.phone img{display:block;width:152%;height:auto;max-width:none;margin-left:-26%;margin-top:-1%}
+.shot-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.shot-frame img[src="current-duct-sizing.webp"]{object-position:50% 65%}
+.shot-frame img[src="floor-plan.webp"]{object-position:50% 42%}
+.shot-frame img[src="room-sizing.webp"]{object-position:50% 16%}
 .paper{color:var(--ink);background:var(--paper);padding:clamp(30px,4vw,65px) 0}
 .paper h2{line-height:1.1;letter-spacing:-.045em;font-size:clamp(1.9rem,3.7vw,3.55rem);margin:0 0 28px}
 .feature-row,.guide-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
@@ -29,11 +37,13 @@ header{background:#071c37}
 #guides{border-top:1px solid #bdcbd9;background:#e1effb}
 .guide-links a{background:#fffdf8;border:1px solid #859db5;border-radius:9px;padding:14px 16px;font-weight:750;color:#104671}
 .showcase-wrap{margin-block:48px}
-.wordmark-media{background:#f3f3f3;width:min(260px,78vw);height:auto;aspect-ratio:4.65;overflow:hidden;border-radius:7px}
-.wordmark-media img{display:block;width:108%;max-width:none;margin:-14.3% 0 0 -4%}
+.wordmark-media{display:grid;place-items:center;width:min(260px,76vw);overflow:hidden;border-radius:8px;background:#fff}
+.wordmark-media img{display:block;width:100%;height:auto;max-width:100%}
 .guide-page article{max-width:760px;margin:auto;padding:50px 0}
 .guide-page article h1{line-height:1.07;margin-inline:0}
 .guide-page article a:not(.btn){text-decoration:underline}
 :focus-visible{outline:3px solid #218acf;outline-offset:3px}
 @media(max-width:880px){.hero .hero-grid{grid-template-columns:1fr}.devices{width:min(100%,690px);margin:auto}.feature-row,.guide-links{grid-template-columns:1fr}}
 @media(max-width:640px){.nav{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px}.nav-links{display:flex;grid-row:2;grid-column:1/-1;margin:0}.nav-actions{grid-column:2;grid-row:1}.nav-actions .btn{font-size:.8rem;padding-inline:10px}.hero-cta .btn{font-size:.9rem;padding-inline:14px}.hero h1{font-size:clamp(2.1rem,9vw,3.4rem)}.screen{padding:5px;border-radius:12px}}
+
+.brand-logo{background:#04112c}

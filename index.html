@@ -273,7 +273,7 @@
 <div class="hero-cta"><a class="btn btn-primary btn-lg" href="https://dashboard.ductbench.com/">Open DuctBench</a><a class="btn btn-outline btn-lg" href="#workflow">See how it works</a></div></div>
 <figure class="devices" aria-label="Two examples from DuctBench">
 <div class="screen"><div class="screen-crop"><img src="floor-plan.webp" alt="DuctBench floor plan with an air handler, duct sizes, branches, and supply grilles" width="726" height="1360" fetchpriority="high"></div></div><span class="device-base" aria-hidden="true"></span>
-<div class="phone"><img src="room-sizing.webp" alt="DuctBench on iPhone showing square footage, target airflow, and suggested duct size" width="1031" height="2048"></div>
+<div class="phone"><div class="phone-display"><img src="room-sizing.webp" alt="DuctBench on iPhone showing square footage, target airflow, and suggested duct size" width="1031" height="2048"></div></div>
 </figure></div></section>
 <section id="features" class="paper"><div class="container">
 <h2>From field check to finished layout</h2>
@@ -293,119 +293,30 @@
               <p class="showcase-sub">Filter by plan or click any screen to inspect at full resolution</p>
             </div>
             <div class="filter-tabs" role="group" aria-label="Filter screenshots">
-              <button type="button" class="filter-btn active" data-filter="all">All Screenshots (8)</button>
-              <button type="button" class="filter-btn" data-filter="free">Free Tier (3)</button>
-              <button type="button" class="filter-btn" data-filter="pro">Pro Plan (5)</button>
+              <button type="button" class="filter-btn active" data-filter="all">All Screenshots (4)</button>
+              <button type="button" class="filter-btn" data-filter="free">Free Tier (2)</button>
+              <button type="button" class="filter-btn" data-filter="pro">Pro Plan (2)</button>
             </div>
           </div>
 
-          <div class="shots-grid" id="shotsGrid">
-            <article class="shot-card" role="button" tabindex="0" data-tier="free" data-title="1. Duct Sizing Calculator (Free Tier)">
-              <div class="shot-frame">
-                <img src="shot-free-1.png" alt="DuctBench Duct Sizing Calculator" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">1. Duct Sizing</span>
-                  <span class="tag tag-free">FREE</span>
-                </div>
-                <p class="shot-desc">Calculate round and rectangular duct dimensions from CFM and friction rate with live velocity checks.</p>
-              </div>
-            </article>
-
-            <article class="shot-card" role="button" tabindex="0" data-tier="free" data-title="2. Duct Check &amp; Equivalent Size (Free Tier)">
-              <div class="shot-frame">
-                <img src="shot-free-2.png" alt="DuctBench Duct Check" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">2. Duct Check</span>
-                  <span class="tag tag-free">FREE</span>
-                </div>
-                <p class="shot-desc">Verify existing duct airflow capacity, static pressure loss, and equivalent rectangular sizes.</p>
-              </div>
-            </article>
-
-            <article class="shot-card" role="button" tabindex="0" data-tier="free" data-title="3. Joist Bay Fit Check (Free Tier)">
-              <div class="shot-frame">
-                <img src="shot-free-3.png" alt="DuctBench Joist Bay Fit" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">3. Joist Bay Fit</span>
-                  <span class="tag tag-free">FREE</span>
-                </div>
-                <p class="shot-desc">Check whether insulated ducts fit inside framing joist bays and soffits before cutting metal.</p>
-              </div>
-            </article>
-
-            <article class="shot-card" role="button" tabindex="0" data-tier="pro" data-title="4. Whole-House Room Airflow &amp; Loads (Pro)">
-              <div class="shot-frame">
-                <img src="shot-pro-1.png" alt="DuctBench Pro Room Airflow" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">4. Room-by-Room Airflow</span>
-                  <span class="tag tag-pro">PRO</span>
-                </div>
-                <p class="shot-desc">Allocate supply and return CFM across every room and balance register airflows.</p>
-              </div>
-            </article>
-
-            <article class="shot-card" role="button" tabindex="0" data-tier="pro" data-title="5. Trunk &amp; Branch Duct Layout (Pro)">
-              <div class="shot-frame">
-                <img src="shot-pro-2.png" alt="DuctBench Pro Duct Layout" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">5. Trunk &amp; Branch Layout</span>
-                  <span class="tag tag-pro">PRO</span>
-                </div>
-                <p class="shot-desc">Visual trunk reductions and branch takeoffs engineered for clean field installation.</p>
-              </div>
-            </article>
-
-            <article class="shot-card" role="button" tabindex="0" data-tier="pro" data-title="6. System Static &amp; Branch Schedule (Pro)">
-              <div class="shot-frame">
-                <img src="shot-pro-3.png" alt="DuctBench Pro System Schedule" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">6. System &amp; Branch Schedule</span>
-                  <span class="tag tag-pro">PRO</span>
-                </div>
-                <p class="shot-desc">Complete run-by-run sizing schedule, damper balance notes, and static pressure totals.</p>
-              </div>
-            </article>
-
-            <article class="shot-card" role="button" tabindex="0" data-tier="pro" data-title="7. Cloud Job History &amp; Team Workspace (Pro)">
-              <div class="shot-frame">
-                <img src="shot-pro-4.png" alt="DuctBench Pro Job History" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">7. Cloud Job History</span>
-                  <span class="tag tag-pro">PRO</span>
-                </div>
-                <p class="shot-desc">Save residential and light-commercial jobs and reopen them from office or jobsite.</p>
-              </div>
-            </article>
-
-            <article class="shot-card" role="button" tabindex="0" data-tier="pro" data-title="8. Branded PDF Engineering Reports (Pro)">
-              <div class="shot-frame">
-                <img src="shot-pro-5.png" alt="DuctBench Pro Branded PDF Reports" loading="lazy" />
-              </div>
-              <div class="shot-meta">
-                <div class="shot-top">
-                  <span class="shot-title">8. Branded PDF Reports</span>
-                  <span class="tag tag-pro">PRO</span>
-                </div>
-                <p class="shot-desc">Export client-ready engineering submittals with your company name and logo.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-</div>
+<div class="shots-grid" id="shotsGrid">
+<article class="shot-card" role="button" tabindex="0" data-tier="free" data-title="Duct Sizing" aria-label="Enlarge Duct Sizing screenshot">
+<div class="shot-frame"><img src="current-duct-sizing.webp" alt="DuctBench sizing calculator with a round duct and airflow result" loading="lazy"></div>
+<div class="shot-meta"><div class="shot-top"><span class="shot-title">Duct Sizing</span><span class="tag tag-free">FREE</span></div><p class="shot-desc">Check how duct size and velocity relate to airflow.</p></div>
+</article>
+<article class="shot-card" role="button" tabindex="0" data-tier="free" data-title="Duct Check" aria-label="Enlarge Duct Check screenshot">
+<div class="shot-frame"><img src="current-duct-check.webp" alt="DuctBench duct check with system tonnage as the airflow source" loading="lazy"></div>
+<div class="shot-meta"><div class="shot-top"><span class="shot-title">Duct Check</span><span class="tag tag-free">FREE</span></div><p class="shot-desc">Check an existing duct using entered CFM or an estimated target from system tonnage.</p></div>
+</article>
+<article class="shot-card" role="button" tabindex="0" data-tier="pro" data-title="Room-by-Room Airflow" aria-label="Enlarge Room-by-Room Airflow screenshot">
+<div class="shot-frame"><img src="room-sizing.webp" alt="DuctBench on iPhone with room area, target airflow and suggested duct size" loading="lazy"></div>
+<div class="shot-meta"><div class="shot-top"><span class="shot-title">Room-by-Room Airflow</span><span class="tag tag-pro">PRO</span></div><p class="shot-desc">Review square footage, estimated loads, and target airflow by room.</p></div>
+</article>
+<article class="shot-card" role="button" tabindex="0" data-tier="pro" data-title="Trunk &amp; Branch Layout" aria-label="Enlarge Trunk &amp; Branch Layout screenshot">
+<div class="shot-frame"><img src="floor-plan.webp" alt="DuctBench floor plan showing a 10-inch run and two 8-inch branches" loading="lazy"></div>
+<div class="shot-meta"><div class="shot-top"><span class="shot-title">Trunk &amp; Branch Layout</span><span class="tag tag-pro">PRO</span></div><p class="shot-desc">Lay out supply and return routes and review duct sizes on the plan.</p></div>
+</article>
+</div></div></div>
     <section id="workflow">
       <div class="container">
         <div class="section-head">
@@ -500,11 +411,8 @@
     <footer>
     <div class="container foot-row">
       <div class="brand">
-        <div class="wordmark-media"><img src="ductbench-wordmark.webp" width="1584" height="672" loading="lazy" alt="DuctBench"></div>
-        <div class="brand-text">
-          <span class="brand-name">DuctBench</span>
-          <span class="brand-sub">HVAC Duct Sizing &amp; Layout</span>
-        </div>
+        <div class="wordmark-media"><img src="wordmark.jpg" width="1584" height="672" loading="lazy" alt="DuctBench"></div>
+
       </div>
       <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
         <div>© 2026 DuctBench · All rights reserved</div>
