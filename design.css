@@ -73,3 +73,14 @@ header{background:#071c37}
 .guide-page article figure img{display:block;max-width:100%;max-height:600px;height:auto;width:auto;border:1px solid #a3b7ca;border-radius:.65rem}
 @media(min-width:681px) and (max-width:880px){#features .feature-row{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:680px){#guides.guide-panel{grid-template-columns:1fr;gap:8px}#guides .guide-links{border-left:0;padding-left:0}}
+
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url("hero-mechanical.svg") center center / cover no-repeat;opacity:.21;pointer-events:none}
+.feature-link img.feature-art{display:block;width:100%;height:auto;aspect-ratio:1.45;object-fit:cover;background:none}
+.feature-link img.feature-layout{object-fit:contain;background:#f3f8fc}
+.feature-link img.feature-report{object-position:center}
+#features #guides h2{display:flex;align-items:center;gap:.48em}
+.guide-icon{width:1.55rem;height:1.55rem;flex:none}
+#guides h2 .guide-icon{width:1.25em;height:1.25em;color:#081831}
+#guides .guide-links a{display:grid;grid-template-columns:1.55rem minmax(0,1fr) auto;gap:clamp(.5rem,1.3vw,1.1rem)}
+#guides .guide-links .guide-icon{color:#14599f}
