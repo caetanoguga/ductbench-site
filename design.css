@@ -129,6 +129,6 @@ header{background:#071c37}
   background: #fff;
 }
 
-#features .feature-fit + .feature-label > span[aria-hidden="true"] {
+#features .feature-fit + .feature-label > span[aria-hidden="false"] {
   display: none;
 }
