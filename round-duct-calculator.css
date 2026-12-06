@@ -1,0 +1,8 @@
+.public-duct-calc{margin:1.5rem 0;padding:clamp(14px,3vw,26px);border:1px solid #a9bccb;border-radius:14px;background:#edf5fc;color:#102844}
+.guide-page article .public-duct-calc h2{margin:0 0 1rem}
+.duct-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,185px),1fr));gap:12px;margin-bottom:1rem}
+.duct-inputs label{display:flex;flex-direction:column;gap:.25rem;font-weight:700}
+.duct-inputs small{font-weight:500;color:#405870}
+.duct-inputs input{margin-top:auto;width:100%;min-height:44px;padding:.6rem;border:1px solid #7b95ab;border-radius:8px;background:#fff;color:#102844;font:inherit;font-size:16px}
+.duct-result{display:block;margin:1rem 0 .6rem;padding:.85rem;border-radius:9px;background:#d4ebfa;font-weight:750;overflow-wrap:anywhere}
+#calculator-basis{margin-bottom:0;font-size:.9rem;color:#354d67}

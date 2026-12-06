@@ -1,16 +1,42 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HVAC Duct Sizing Calculator | DuctBench</title><meta name="description" content="Check a duct against entered airflow or estimate airflow from system tonnage.">
-<link rel="canonical" href="https://ductbench.com/hvac-duct-sizing-calculator.html"><link rel="icon" href="db-mark.webp">
-<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="design.css"></head>
+<title>HVAC Duct Sizing Calculator | DuctBench</title><meta name="description" content="Calculate round duct diameter from airflow (CFM) and target velocity (FPM), or check velocity through an existing duct. Free online tool.">
+<link rel="canonical" href="https://ductbench.com/hvac-duct-sizing-calculator"><link rel="icon" href="db-mark.webp">
+<link rel="stylesheet" href="site.css"><link rel="stylesheet" href="design.css"><link rel="stylesheet" href="round-duct-calculator.css"><script src="round-duct-calculator.js" defer></script></head>
 <body class="guide-page"><header><div class="container nav">
 <a href="./" class="brand"><img class="brand-logo" src="db-mark.webp" alt="" width="62" height="62"><span class="brand-name">DuctBench</span></a>
 <nav class="nav-links" aria-label="Main navigation"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#pricing">Plans</a></nav>
 <div class="nav-actions"><a class="btn btn-primary" href="https://dashboard.ductbench.com/">Open DuctBench</a></div>
 </div></header>
-<main class="paper"><div class="container"><article><p><a href="./#guides">← DuctBench guides</a></p><h1>HVAC Duct Sizing Calculator</h1><p>Check a duct against entered airflow or estimate airflow from system tonnage.</p><h2>Start with the airflow for this run</h2><p>Use the design CFM for the duct you are checking. If you only have the equipment tonnage, DuctBench can multiply it by an airflow-per-ton value you enter. For example, 3 tons × 400 CFM per ton gives an estimated 1,200 CFM. Use an assigned branch airflow to check a room run.</p><h2>Compare velocity and fit</h2><p>Enter the duct’s inside dimensions and compare the result with the project’s velocity target. Then open the fit check to compare the outside dimensions with the space you measured.</p>
+<main class="paper"><div class="container"><article><p><a href="./#guides">← DuctBench guides</a></p><h1>HVAC Duct Sizing Calculator</h1><p>Find the minimum inside diameter for a round duct from airflow and maximum velocity, or check the velocity through a duct you measured.</p>
+<section class="public-duct-calc" aria-labelledby="calculator-title">
+<h2 id="calculator-title">Round Duct Calculator</h2>
+<form id="public-duct-form" aria-describedby="calculator-basis">
+<div class="duct-inputs">
+<label for="design-flow">Airflow (CFM)<input id="design-flow" name="flow" type="number" inputmode="decimal" min="0.01" step="any" value="600" required></label>
+<label for="target-speed">Maximum velocity (FPM)<input id="target-speed" name="velocity" type="number" inputmode="decimal" min="0.01" step="any" value="600" required></label>
+<label for="existing-diameter">Existing inside diameter (in) <small>Optional</small><input id="existing-diameter" name="diameter" type="number" inputmode="decimal" min="0.01" step="any" placeholder="e.g. 14"></label>
+</div>
+<button class="btn btn-primary" type="submit">Calculate duct size</button>
+<output id="public-duct-result" class="duct-result" role="status" aria-live="polite">At 600 CFM and 600 FPM, the minimum inside diameter is 13.54 in.</output>
+</form>
+<p id="calculator-basis">Velocity-based estimate. Use your duct material and supplier’s listed sizes, then check friction loss, available static pressure, and installation clearance for the job.</p>
+</section>
+<h2>Worked example: 600 CFM at 600 FPM</h2>
+<p>Divide 600 CFM by 600 FPM to get 1 sq ft of required area. For a round duct, that gives a minimum inside diameter of about 13.54 inches. A 14-inch inside diameter gives about 561 FPM at the same airflow.</p>
+<h2>How to calculate round duct size from CFM</h2>
+<ol>
+<li>Divide airflow in CFM by maximum velocity in FPM to get area in square feet.</li>
+<li>Multiply the area by 144 to convert it to square inches.</li>
+<li>Multiply by 4, divide by π, and take the square root to get the inside diameter in inches.</li>
+</ol>
+<p>To check an existing duct, divide airflow by the duct cross-sectional area in square feet.</p>
+<h2>Can I estimate CFM from system tonnage?</h2>
+<p>Use the equipment airflow target if you have it. You can also make a preliminary estimate with an airflow-per-ton value. For example, 3 tons × 400 CFM per ton gives 1,200 CFM. Use the assigned airflow for a room branch.</p>
+<h2>How do I check if the duct fits?</h2>
+<p>Compare the duct’s outside dimensions, including applicable wrap, with the opening you measured. See the <a href="joist-bay-duct-clearance">joist-bay clearance guide</a> for an example.</p>
 <figure><img src="current-duct-check.webp" alt="DuctBench duct check workspace" loading="lazy"></figure><p><a class="btn" href="https://dashboard.ductbench.com/#duct-check">Open this tool in DuctBench</a></p>
-<h2>Related guides</h2><p><a href="joist-bay-duct-clearance.html">Duct Fit &amp; Joist-Bay Clearance</a> · <a href="trunk-and-branch-duct-layout.html">Trunk &amp; Branch Duct Layout</a> · <a href="hvac-job-reports.html">Branded HVAC Job Reports</a></p></article></div></main>
+<h2>Related guides</h2><p><a href="joist-bay-duct-clearance">Duct Fit &amp; Joist-Bay Clearance</a> · <a href="trunk-and-branch-duct-layout">Trunk &amp; Branch Duct Layout</a> · <a href="hvac-job-reports">Branded HVAC Job Reports</a></p></article></div></main>
 <footer>
     <div class="container foot-row">
       <div class="brand">
