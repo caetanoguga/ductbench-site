@@ -104,3 +104,31 @@ header{background:#071c37}
 #features .feature-row > a:nth-child(3) .feature-label > span {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23145da4' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 2h7l5 5v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 0v5h5M8.5 12h7m-7 4h7'/%3E%3C/svg%3E");
 }
+#features .feature-fit {
+  position: relative;
+  background: #e6f1fa url("current-joist-fit.webp")
+    57% 26% / 220% auto no-repeat;
+}
+
+#features .feature-fit::after {
+  content: "2 in short on height";
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #fff0d9;
+  color: #82420e;
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#features .feature-fit + .feature-label {
+  background: #fff;
+}
+
+#features .feature-fit + .feature-label > span[aria-hidden="true"] {
+  display: none;
+}
