@@ -3,18 +3,21 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>DuctBench — HVAC Duct Sizing, Clearance &amp; Trunk Layout Software</title>
-  <meta name="description" content="Check HVAC duct sizes from airflow, verify joist-bay fit, plan trunk and branch layouts, and export branded PDF job reports with DuctBench." />
+  <title>HVAC Duct Sizing &amp; Layout Software | DuctBench</title>
+  <meta name="description" content="Size HVAC ducts, check joist-bay clearance, plan room airflow and trunk routes in 2D and 3D, and export material takeoffs and PDF job reports." />
   <link id="dbFavicon" rel="icon" type="image/webp" href="db-mark.webp" />
   <link id="dbTouchIcon" rel="apple-touch-icon" href="db-mark.webp" />
   <link rel="stylesheet" href="site.css">
 <link rel="canonical" href="https://ductbench.com/">
 <meta property="og:title" content="DuctBench | HVAC Duct Sizing &amp; Layout Software">
-<meta property="og:description" content="Check duct fit, plan room airflow, and export branded job reports.">
+<meta property="og:description" content="Size ducts, check joist-bay fit, plan room airflow and duct routes, and share job reports.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ductbench.com/">
-<meta property="og:image" content="https://ductbench.com/floor-plan.webp">
+<meta property="og:image" content="https://ductbench.com/layout-detail.webp">
+<meta property="og:image:alt" content="DuctBench floor plan with labeled HVAC duct routes">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="design.css">
+<script src="product-tour.js" defer></script>
 </head>
 <body>
 
@@ -25,13 +28,25 @@
 </div></header>
 <main>
 <section class="hero"><div class="container hero-grid">
-<div><h1>HVAC duct sizing and layout software</h1>
-<p>Check duct fit, plan room airflow, and export branded job reports.</p>
-<div class="hero-cta"><a class="btn btn-primary btn-lg" href="https://dashboard.ductbench.com/">Open DuctBench</a><a class="btn btn-outline btn-lg" href="#workflow">See how it works</a></div></div>
-<figure class="devices" aria-label="Two examples from DuctBench">
-<div class="screen"><div class="screen-crop"><img src="floor-plan.webp" alt="DuctBench floor plan with an air handler, duct sizes, branches, and supply grilles" width="726" height="1360" fetchpriority="high"></div></div><span class="device-base" aria-hidden="true"></span>
-<div class="phone"><div class="phone-display"><img src="room-sizing.webp" alt="DuctBench on iPhone showing square footage, target airflow, and suggested duct size" width="1031" height="2048"></div></div>
-</figure></div></section>
+<div class="hero-copy"><p class="hero-audience">Built for HVAC contractors &amp; designers</p>
+<h1>HVAC duct sizing &amp; layout software</h1>
+<p>Size supply and return ducts, check joist-bay clearance, and draw trunk-and-branch layouts. Turn your design into a material takeoff and an installation-ready PDF.</p>
+<div class="hero-cta"><a class="btn btn-primary btn-lg" href="https://dashboard.ductbench.com/">Open DuctBench</a><a class="btn btn-outline btn-lg" href="#features">Explore features</a></div></div>
+<div class="hero-tour" data-product-tour role="region" aria-label="DuctBench product tour">
+<figure class="devices" id="tour-screens">
+<div class="screen"><div class="screen-crop"><img data-tour-laptop src="layout-detail.webp" alt="DuctBench floor plan with equipment, duct sizes, and branch routes" width="528" height="400" fetchpriority="high"></div></div><span class="device-base" aria-hidden="true"></span>
+<div class="phone"><div class="phone-display"><img data-tour-phone src="room-sizing.webp" alt="DuctBench phone view showing room square footage, target airflow, and suggested duct size" width="1031" height="2048"></div></div>
+</figure>
+<div class="tour-controls" hidden>
+<div class="tour-choices" role="group" aria-label="Choose a product tour slide">
+<button type="button" data-tour-slide="0" aria-pressed="false" aria-controls="tour-screens">Size &amp; Check</button>
+<button type="button" data-tour-slide="1" aria-pressed="true" aria-controls="tour-screens">Plan the System</button>
+<button type="button" data-tour-slide="2" aria-pressed="false" aria-controls="tour-screens">Install &amp; Report</button>
+</div>
+<button type="button" data-tour-play>Pause slideshow</button>
+<span class="tour-announcement" data-tour-status aria-live="polite"></span>
+</div>
+</div></div></section>
 <section id="features" class="paper"><div class="container">
 <h2>From field check to finished layout</h2>
 <div class="feature-row">
@@ -46,6 +61,46 @@
 <a href="trunk-and-branch-duct-layout"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 21v-6L3 8l3-3 6 6 6-6 3 3-7 7v6zM3 8l-1-1 3-3 1 1m12 0 1-1 3 3-1 1"/></svg><span>Plan trunk and branch ductwork</span><span aria-hidden="true">→</span></a>
 <a href="hvac-duct-sizing-calculator"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M10.5 10.8C7 8.5 7 3 12 3c4 0 5 4 2 6.5l-1 1m.7 2.8c4-2 8 .7 6.8 4.5-1.4 4.1-6.5 4.1-7.6-.2l-.3-3.6m-2 .1c.2 4-3.5 7.4-6.7 4.7-3.3-2.7-1-7 3.1-6.5l3 .1"/></svg><span>Estimate airflow from system tonnage</span><span aria-hidden="true">→</span></a>
 </div></div>
+<section class="feature-inventory" aria-labelledby="inventory-heading">
+<h2 id="inventory-heading">DuctBench features</h2>
+<div class="inventory-grid">
+<article><h3>HVAC duct sizing and diagnostics</h3><ul>
+<li><a href="hvac-duct-sizing-calculator">Round duct sizing calculator</a> and sizing checks for round and rectangular ducts, including flex, metal, and insulated constructions.</li>
+<li>Check existing ducts against entered airflow or a system-tonnage estimate. Review air velocity, friction rate, fitting losses, and available static pressure.</li>
+<li><a href="joist-bay-duct-clearance">Joist-bay clearance and duct fit</a>, with duct cross-sections and parallel-run options when available.</li>
+<li>Existing-system checks for measured airflow, total external static pressure, and component pressure drop.</li>
+</ul></article>
+<article><h3>Room airflow and equipment sizing</h3><ul>
+<li>Estimate room-by-room cooling loads and target CFM using room dimensions, ceiling geometry, windows, and load inputs. See floor area and job totals.</li>
+<li>Review suggested room duct sizes, velocity targets, duct construction illustrations, and grille and boot options.</li>
+<li>Calculate return duct and grille sizing, including multiple equal returns and box-neck and face dimensions.</li>
+<li>Review mini-split sizing estimates and record room notes.</li>
+</ul></article>
+<article><h3>2D and 3D HVAC duct layout</h3><ul>
+<li><a href="trunk-and-branch-duct-layout">Trunk and branch builder</a> with multiple trunks, takeoffs, wye size diagrams, reductions, equipment orientation, and supply and return paths.</li>
+<li>Draw rooms and openings across multiple floors. Place air handlers, condensers, grilles, fittings, risers, and duct routes.</li>
+<li>Review the schematic 3D cutaway and cooling load maps. Select plan items to see connections, sizes, assigned airflow, and lengths.</li>
+<li>Estimate refrigerant line-set length from horizontal routing and elevation changes, or enter a measured total.</li>
+</ul></article>
+<article><h3>Material takeoff and job reports</h3><ul>
+<li>Review duct lengths by section, size, and material, plus fittings, collars, boots, and grilles. Highlight matching items on the plan.</li>
+<li>Record drawn and field-measured lengths and ordering allowances. Export a supplier material list as CSV.</li>
+<li><a href="hvac-job-reports">Export branded Installation and Detailed PDFs</a> with room and duct schedules, floor plans, trunk routing, and wye diagrams. The Detailed Report adds the design calculations and checks.</li>
+<li>Preview reports and include available 3D views, cooling load maps, and measurements.</li>
+</ul></article>
+<article><h3>Field review and commissioning</h3><ul>
+<li>Jump from a Review Job warning to the affected section on the plan. Find loose ends, missing duct sizes, outlet connections, and pending line-set lengths.</li>
+<li>Record who verified field measurements and when, including duct lengths, grille openings, and equipment elevations.</li>
+<li>Compare measured outlet CFM with design targets and record final static pressure and balancing notes.</li>
+</ul></article>
+<article><h3>Saved jobs and team access</h3><ul>
+<li>Save, reopen, and copy jobs from Job History. Keep drawings, schedules, and report details with the job.</li>
+<li>Add company branding to reports and manage email invitations and owner, admin, or technician roles.</li>
+<li>Use DuctBench on a phone, tablet, or desktop.</li>
+</ul></article>
+</div>
+<p class="inventory-plans">See the <a href="#pricing">Field Starter and Pro plan preview</a> for availability.</p>
+</section>
 <div class="section-launch"><a class="btn" href="https://dashboard.ductbench.com/">Open DuctBench</a></div>
 </div></section>
 <div class="container">        <div class="showcase-wrap" id="screenshots">
