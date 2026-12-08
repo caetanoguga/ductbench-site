@@ -93,7 +93,7 @@ header{background:#071c37}
 .hero-tour .phone-display{padding:11% 0 4%}
 .hero-tour .phone-display img{object-fit:cover;object-position:top}
 .hero-tour[data-active-slide="0"] .phone-display img{object-position:55% 25%}
-.hero-tour[data-active-slide="2"] .phone-display img{object-fit:contain}
+.hero-tour[data-active-slide="0"] .phone-display img,.hero-tour[data-active-slide="2"] .phone-display img{object-fit:contain}
 .tour-controls{margin-top:16px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
 .tour-controls[hidden]{display:none}
 .tour-choices{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
@@ -117,4 +117,58 @@ header{background:#071c37}
  .hero-tour .devices{width:100%;padding-right:23%}
  .hero-tour .phone{width:32%}
  .hero .hero-copy>p:not(.hero-audience){margin-bottom:20px}
+}
+
+/* Homepage feature catalog */
+.feature-link img.feature-fit { object-position: center 24%; }
+.feature-inventory {
+  padding: clamp(16px, 4vw, 52px);
+  border: 1px solid #284963;
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 10% 0%, #1b415b, #0c2033 58%);
+  color: #f4f9ff;
+  box-shadow: 0 20px 44px #102d4b18;
+}
+.inventory-header { margin-bottom: clamp(24px, 4vw, 38px); }
+#features .feature-inventory h2 {
+  margin: 0 0 8px;
+  color: #f4f9ff;
+  font-size: clamp(1.7rem, 4vw, 2.65rem);
+  letter-spacing: -.035em;
+}
+.inventory-header p { margin: 0; color: #d0e2ee; max-width: 52ch; }
+.inventory-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.8vw, 22px);
+}
+.inventory-grid article {
+  position: relative;
+  padding: clamp(16px, 2.2vw, 27px);
+  border: 1px solid #52728a;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1b3950, #122c41);
+}
+.inventory-icon {
+  display: block;
+  width: 45px;
+  height: 45px;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 14px;
+  border: 1px solid #4a7b95;
+  border-radius: 12px;
+  background: #254c65;
+  color: #a9e8ff;
+}
+.inventory-grid h3 { color: #f4f9ff; font-size: 1.14rem; margin-bottom: 14px; }
+.inventory-grid ul { padding-left: 1em; color: #d6e5ef; font-size: .93rem; line-height: 1.55; }
+.inventory-grid li::marker { color: #84d7f6; }
+.inventory-grid li + li { margin-top: .65rem; }
+.feature-inventory a { color: #a9e8ff; }
+.inventory-plans { margin: 22px 0 0; color: #d0e2ee; }
+@media (max-width: 960px) {
+  .inventory-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .inventory-grid { grid-template-columns: minmax(0, 1fr); }
 }

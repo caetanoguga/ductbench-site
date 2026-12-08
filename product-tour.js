@@ -9,8 +9,8 @@
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const slides = [
     [
-      ['current-duct-sizing.webp', 'Duct sizing calculator showing round metal duct inputs and calculated CFM'],
-      ['current-joist-fit.webp', 'Joist-bay fit check with a duct cross-section and clearance result']
+      ['joist-bay-fit-preview.webp', 'Joist-bay fit results showing opening dimensions, duct clearance, and parallel duct runs'],
+      ['joist-bay-fit-preview.webp', 'Joist-bay fit check with a duct cross-section and clearance result']
     ],
     [
       ['layout-detail.webp', laptop.alt],
