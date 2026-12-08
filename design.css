@@ -129,12 +129,10 @@ header{background:#071c37}
   color: #f4f9ff;
   box-shadow: 0 20px 44px #102d4b18;
 }
-.inventory-header { margin-bottom: clamp(24px, 4vw, 38px); }
-#features .feature-inventory h2 {
-  margin: 0 0 8px;
-  color: #f4f9ff;
-  font-size: clamp(1.7rem, 4vw, 2.65rem);
-  letter-spacing: -.035em;
+.inventory-header {
+  margin-bottom: clamp(24px, 4vw, 38px);
+  background: transparent;
+  border-bottom: 0;
 }
 .inventory-header p { margin: 0; color: #d0e2ee; max-width: 52ch; }
 .inventory-grid {
