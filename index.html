@@ -275,7 +275,9 @@
         <div>© 2026 DuctBench · All rights reserved</div>
         <div class="foot-links">
           <a href="#terms" id="openTerms">Terms &amp; Conditions</a>
-          <a href="#privacy" id="openPrivacy">Privacy Policy</a>
+          <a href="/support/">Support</a>
+          <a href="/privacy/">Privacy Policy</a>
+          <a href="/privacy-choices/">Privacy Choices</a>
         </div>
       </div>
       <div><a href="https://dashboard.ductbench.com/" style="color:var(--accent-soft);font-weight:600">Open App →</a></div>
@@ -314,28 +316,6 @@
     </div>
   </div>
 
-  <div class="legal-modal" id="privacyModal" role="dialog" aria-modal="true">
-    <div class="legal-box">
-      <div class="lightbox-head">
-        <strong style="color:#fff;font-size:1.1rem">Privacy Policy</strong>
-        <button type="button" class="lightbox-close" data-close-legal="1">Close ✕</button>
-      </div>
-      <div class="legal-body">
-        <p><strong>Effective Date:</strong> December 2026</p>
-        <h4>1. Information We Collect</h4>
-        <p>When you create an account, we collect your email address, encrypted password hash, optional company profile details (company name, contact info for PDF reports), and the HVAC project data you save in your workspace.</p>
-        <h4>2. Payment Processing</h4>
-        <p>Subscription payments are processed securely by Stripe. DuctBench never sees, collects, or stores your full credit card number on our servers; we only store your Stripe subscription status to manage Pro access.</p>
-        <h4>3. How We Use Your Information</h4>
-        <p>We use your information strictly to authenticate your account, sync your saved jobs across devices, generate your branded PDF reports, and manage subscription billing. We do not sell, rent, or trade your personal or project data to third parties.</p>
-        <h4>4. Cookies &amp; Security</h4>
-        <p>DuctBench uses an essential HTTP-only session cookie solely to keep you signed in securely. Your data is encrypted in transit over HTTPS and stored on Cloudflare's secure infrastructure.</p>
-        <h4>5. Data Deletion &amp; Your Rights</h4>
-        <p>You can update or delete your saved jobs at any time inside the app, or request full deletion of your account and associated records by contacting DuctBench support.</p>
-      </div>
-    </div>
-  </div>
-
   <script>
     (function () {
       document.querySelectorAll('.filter-btn').forEach(function (btn) {
@@ -369,15 +349,12 @@
       });
 
       var termsModal = document.getElementById('termsModal');
-      var privacyModal = document.getElementById('privacyModal');
       var openTerms = document.getElementById('openTerms');
-      var openPrivacy = document.getElementById('openPrivacy');
       if (openTerms) openTerms.addEventListener('click', function (e) { e.preventDefault(); termsModal.classList.add('open'); });
-      if (openPrivacy) openPrivacy.addEventListener('click', function (e) { e.preventDefault(); privacyModal.classList.add('open'); });
 
       function openLinkedPolicy() {
         if (location.hash === '#terms') termsModal.classList.add('open');
-        if (location.hash === '#privacy') privacyModal.classList.add('open');
+        if (location.hash === '#privacy') location.replace('/privacy/');
       }
       window.addEventListener('hashchange', openLinkedPolicy);
       openLinkedPolicy();
@@ -385,14 +362,13 @@
       var closeAllModals = function () {
         if (lb) lb.classList.remove('open');
         if (termsModal) termsModal.classList.remove('open');
-        if (privacyModal) privacyModal.classList.remove('open');
       };
       var closeBtn = document.getElementById('lightboxClose');
       if (closeBtn) closeBtn.addEventListener('click', closeAllModals);
       document.querySelectorAll('[data-close-legal]').forEach(function (b) {
         b.addEventListener('click', closeAllModals);
       });
-      [lb, termsModal, privacyModal].forEach(function (m) {
+      [lb, termsModal].forEach(function (m) {
         if (m) m.addEventListener('click', function (e) { if (e.target === m) closeAllModals(); });
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAllModals(); });
