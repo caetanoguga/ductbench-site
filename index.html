@@ -18,6 +18,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="design.css?v=features-2">
 <script src="product-tour.js?v=features-2" defer></script>
+<style>
+  #pricing .pricing-grid {
+    max-width: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  @media (max-width: 900px) {
+    #pricing .pricing-grid {
+      max-width: 560px;
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
 </head>
 <body>
 
@@ -102,7 +114,7 @@
 <li>Use DuctBench on a phone, tablet, or desktop.</li>
 </ul></article>
 </div>
-<p class="inventory-plans">See the <a href="#pricing">Field Starter and Pro plan preview</a> for availability.</p>
+<p class="inventory-plans">See the <a href="#pricing">Free, Pro Single, and Team plans</a> for availability.</p>
 </section>
 <div class="section-launch"><a class="btn" href="https://dashboard.ductbench.com/">Open DuctBench</a></div>
 </div></section>
@@ -206,12 +218,11 @@
       <div class="container">
         <div class="section-head">
           <h2>Simple, Transparent Pricing</h2>
-          <p>Launch plan preview. Checkout is closed during the private pilot.</p>
+          <p>Start with the field tools, get the full app for yourself, or bring your crew into one workspace.</p>
         </div>
         <div class="pricing-grid">
           <div class="price-card">
-            <span class="tag tag-free" style="align-self:flex-start;margin-bottom:12px">FIELD TOOLS</span>
-            <h3>Field Starter</h3>
+            <h3>Free</h3>
             <div class="price">$0 <span>/ month</span></div>
             <p style="color:var(--muted);font-size:0.92rem;margin:0">Essential calculators for quick on-site sizing and clearance checks.</p>
             <ul class="feat-list">
@@ -224,19 +235,31 @@
           </div>
 
           <div class="price-card featured">
-            <span class="tag tag-pro" style="align-self:flex-start;margin-bottom:12px">PLAN PREVIEW</span>
-            <h3>DuctBench Pro</h3>
+            <h3>Pro Single</h3>
             <div class="price">$19 <span>/ month or $190 billed yearly</span></div>
-            <p style="color:var(--muted);font-size:0.92rem;margin:0">Complete duct layout, saved jobs, and branded PDF reports.</p>
+            <p style="color:var(--muted);font-size:0.92rem;margin:0">Full DuctBench access for one user.</p>
             <ul class="feat-list">
-              <li>Everything in Field Starter</li>
+              <li>Everything in Free</li>
               <li>Whole-house room airflow &amp; load estimates</li>
               <li>Full trunk, branch &amp; floor plan layouts</li>
               <li>Interactive 3D duct layout preview</li>
               <li>Cloud-saved jobs &amp; Job History</li>
               <li>Branded PDF engineering reports</li>
             </ul>
-            <a href="https://dashboard.ductbench.com/#plans" class="btn btn-primary">View Plans in DuctBench</a>
+            <a href="https://dashboard.ductbench.com/#plans" class="btn btn-primary">View Pro Single</a>
+          </div>
+
+          <div class="price-card">
+            <h3>Team</h3>
+            <div class="price">$69 <span>/ month</span></div>
+            <p style="color:var(--muted);font-size:0.92rem;margin:0">Full DuctBench access for your company.</p>
+            <ul class="feat-list">
+              <li>Everything in Pro Single</li>
+              <li>Unlimited team members</li>
+              <li>Invite and manage users in one company workspace</li>
+              <li>Share company jobs according to member roles</li>
+            </ul>
+            <a href="https://dashboard.ductbench.com/#plans" class="btn btn-outline">View Team</a>
           </div>
         </div>
       </div>
@@ -251,9 +274,8 @@
       <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
         <div>© 2026 DuctBench · All rights reserved</div>
         <div class="foot-links">
-          <a href="/support/">Support</a>
-          <a href="/privacy/">Privacy Policy</a>
-          <a href="/privacy-choices/">Privacy Choices</a>
+          <a href="#terms" id="openTerms">Terms &amp; Conditions</a>
+          <a href="#privacy" id="openPrivacy">Privacy Policy</a>
         </div>
       </div>
       <div><a href="https://dashboard.ductbench.com/" style="color:var(--accent-soft);font-weight:600">Open App →</a></div>
@@ -283,7 +305,7 @@
         <h4>2. Engineering &amp; Field Verification Disclaimer</h4>
         <p>DuctBench provides airflow sizing, static pressure, and clearance estimation tools intended as a design aid for qualified HVAC professionals. All calculations, layouts, and PDF reports must be verified by a licensed HVAC contractor or professional engineer against local mechanical codes, equipment manufacturer specifications, and actual jobsite conditions prior to fabrication or installation.</p>
         <h4>3. Accounts, Subscriptions &amp; Free Trial</h4>
-        <p>The Free Starter plan provides ongoing access to basic duct sizing and clearance tools. DuctBench Pro includes a 7-day free trial for new subscribers, after which your selected monthly or annual subscription bills automatically through Stripe unless canceled before the trial ends. You may cancel anytime; access continues through the end of the current billing period.</p>
+        <p>The Free plan provides ongoing access to basic duct sizing and clearance tools. Eligible new Pro Single subscribers receive a 7-day free trial. Pro Single is billed monthly or annually, and Team is billed monthly. Paid subscriptions renew through Stripe unless canceled before the next charge. You may cancel anytime; access continues through the end of the current billing period.</p>
         <h4>4. Acceptable Use &amp; Intellectual Property</h4>
         <p>You retain full ownership of the job data, customer details, and project layouts you create in DuctBench. You agree not to reverse-engineer, scrape, resell, or share account credentials outside your authorized company team.</p>
         <h4>5. Limitation of Liability</h4>
