@@ -274,7 +274,7 @@
       <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
         <div>© 2026 DuctBench · All rights reserved</div>
         <div class="foot-links">
-          <a href="#terms" id="openTerms">Terms &amp; Conditions</a>
+          <a href="/terms/">Terms &amp; Conditions</a>
           <a href="/support/">Support</a>
           <a href="/privacy/">Privacy Policy</a>
           <a href="/privacy-choices/">Privacy Choices</a>
@@ -291,28 +291,6 @@
         <button type="button" class="lightbox-close" id="lightboxClose">Close ✕</button>
       </div>
       <img id="lightboxImg" src="" alt="DuctBench App Screenshot" />
-    </div>
-  </div>
-
-  <div class="legal-modal" id="termsModal" role="dialog" aria-modal="true">
-    <div class="legal-box">
-      <div class="lightbox-head">
-        <strong style="color:#fff;font-size:1.1rem">Terms &amp; Conditions</strong>
-        <button type="button" class="lightbox-close" data-close-legal="1">Close ✕</button>
-      </div>
-      <div class="legal-body">
-        <p><strong>Effective Date:</strong> December 2026</p>
-        <h4>1. Acceptance of Terms</h4>
-        <p>By accessing or using DuctBench (ductbench.com and its web application), you agree to be bound by these Terms &amp; Conditions. If you are using DuctBench on behalf of a company, you represent that you have authority to bind that business.</p>
-        <h4>2. Engineering &amp; Field Verification Disclaimer</h4>
-        <p>DuctBench provides airflow sizing, static pressure, and clearance estimation tools intended as a design aid for qualified HVAC professionals. All calculations, layouts, and PDF reports must be verified by a licensed HVAC contractor or professional engineer against local mechanical codes, equipment manufacturer specifications, and actual jobsite conditions prior to fabrication or installation.</p>
-        <h4>3. Accounts, Subscriptions &amp; Free Trial</h4>
-        <p>The Free plan provides ongoing access to basic duct sizing and clearance tools. Eligible new Pro Single subscribers receive a 7-day free trial. Pro Single is billed monthly or annually, and Team is billed monthly. Paid subscriptions renew through Stripe unless canceled before the next charge. You may cancel anytime; access continues through the end of the current billing period.</p>
-        <h4>4. Acceptable Use &amp; Intellectual Property</h4>
-        <p>You retain full ownership of the job data, customer details, and project layouts you create in DuctBench. You agree not to reverse-engineer, scrape, resell, or share account credentials outside your authorized company team.</p>
-        <h4>5. Limitation of Liability</h4>
-        <p>DuctBench is provided "as is" without warranties of any kind. To the maximum extent permitted by law, DuctBench shall not be liable for indirect, incidental, or consequential damages, material waste, or installation costs resulting from reliance on software estimates.</p>
-      </div>
     </div>
   </div>
 
@@ -348,12 +326,9 @@
         });
       });
 
-      var termsModal = document.getElementById('termsModal');
-      var openTerms = document.getElementById('openTerms');
-      if (openTerms) openTerms.addEventListener('click', function (e) { e.preventDefault(); termsModal.classList.add('open'); });
 
       function openLinkedPolicy() {
-        if (location.hash === '#terms') termsModal.classList.add('open');
+        if (location.hash === '#terms') location.replace('/terms/');
         if (location.hash === '#privacy') location.replace('/privacy/');
       }
       window.addEventListener('hashchange', openLinkedPolicy);
@@ -361,16 +336,10 @@
 
       var closeAllModals = function () {
         if (lb) lb.classList.remove('open');
-        if (termsModal) termsModal.classList.remove('open');
       };
       var closeBtn = document.getElementById('lightboxClose');
       if (closeBtn) closeBtn.addEventListener('click', closeAllModals);
-      document.querySelectorAll('[data-close-legal]').forEach(function (b) {
-        b.addEventListener('click', closeAllModals);
-      });
-      [lb, termsModal].forEach(function (m) {
-        if (m) m.addEventListener('click', function (e) { if (e.target === m) closeAllModals(); });
-      });
+      if (lb) lb.addEventListener('click', function (e) { if (e.target === lb) closeAllModals(); });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAllModals(); });
 
     })();
