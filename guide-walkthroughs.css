@@ -1,0 +1,13 @@
+.guide-page article .guide-intro { font-size: 1.12rem; max-width: 68ch; }
+.guide-page .guide-contents { display:block; margin:1.4rem 0 2rem; padding:1rem 1.2rem; border:1px solid #b5c9db; border-radius:.7rem; background:#eaf3fa; color:#142b46; }
+.guide-page .guide-contents ol { margin:.5rem 0 0; }
+.guide-page article li { margin-block:.45rem; }
+.guide-page article h2[id] { scroll-margin-top:6rem; }
+.guide-page article .guide-screenshot img { width:auto; max-height:780px; max-width:100%; }
+.guide-page article .guide-screenshot figcaption { margin-top:.45rem; font-size:.9rem; }
+.guide-page article table { width:100%; border-collapse:collapse; }
+.guide-page article caption { text-align:left; font-weight:650; margin-bottom:.45rem; }
+.guide-page article :is(th,td) { text-align:left; padding:.55rem; border:1px solid #b5c9db; vertical-align:top; }
+.guide-page article details { padding:.55rem .7rem; border-bottom:1px solid #b5c9db; }
+.guide-page article details summary { cursor:pointer; font-weight:650; }
+.guide-page article details p { margin:.45rem 0 0; }
