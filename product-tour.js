@@ -22,7 +22,7 @@
     ],
     [
       ['ductbench-type-3-connector.webp', 'Dimensioned Type 3 connector in DuctBench Duct Area and Takeoff'],
-      ['ductbench-type-3-connector.webp', 'Type 3 connector with labeled inlet and outlet dimensions']
+      ['ductbench-reducing-tee-phone.webp', 'Full DuctBench iPhone screen showing the rectangular reducing tee drawing, dimension fields, and bottom navigation']
     ]
   ];
   let active = 1;
