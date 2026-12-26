@@ -21,8 +21,8 @@
       ['shot-pro-5.png', 'Mobile-sized view of a DuctBench ductwork report']
     ],
     [
-      ['ductbench-sheet-metal-takeoff.webp', 'Round duct drawing and dimension fields in DuctBench Duct Area and Takeoff'],
-      ['ductbench-sheet-metal-takeoff.webp', 'DuctBench round duct fitting editor']
+      ['ductbench-type-3-connector.webp', 'Dimensioned Type 3 connector in DuctBench Duct Area and Takeoff'],
+      ['ductbench-type-3-connector.webp', 'Type 3 connector with labeled inlet and outlet dimensions']
     ]
   ];
   let active = 1;
