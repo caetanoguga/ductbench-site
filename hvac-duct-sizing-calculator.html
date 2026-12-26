@@ -1,8 +1,26 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HVAC Duct Sizing Calculator | DuctBench</title><meta name="description" content="Calculate round duct diameter from airflow (CFM) and target velocity (FPM), or check velocity through an existing duct. Free online tool.">
-<link rel="canonical" href="https://ductbench.com/hvac-duct-sizing-calculator"><link rel="icon" href="db-mark.webp">
+
+<link rel="icon" href="db-mark.webp">
 <link rel="stylesheet" href="site.css"><link rel="stylesheet" href="design.css"><link rel="stylesheet" href="round-duct-calculator.css"><script src="round-duct-calculator.js" defer></script><link rel="stylesheet" href="guide-walkthroughs.css">
+<title>HVAC Duct Sizing Calculator | CFM to Duct Diameter</title>
+<meta name="description" content="Calculate round duct diameter from airflow and target velocity, or check velocity through an existing duct. Use the free DuctBench duct sizing calculator.">
+<link rel="canonical" href="https://ductbench.com/hvac-duct-sizing-calculator">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DuctBench">
+<meta property="og:title" content="HVAC Duct Sizing Calculator | CFM to Duct Diameter">
+<meta property="og:description" content="Calculate round duct diameter from airflow and target velocity, or check velocity through an existing duct. Use the free DuctBench duct sizing calculator.">
+<meta property="og:url" content="https://ductbench.com/hvac-duct-sizing-calculator">
+<meta property="og:image" content="https://ductbench.com/ductbench-layout-social.webp">
+<meta property="og:image:alt" content="DuctBench 3D cutaway of the same floor plan showing ducts, grilles, walls, windows, and equipment">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HVAC Duct Sizing Calculator | CFM to Duct Diameter">
+<meta name="twitter:description" content="Calculate round duct diameter from airflow and target velocity, or check velocity through an existing duct. Use the free DuctBench duct sizing calculator.">
+<meta name="twitter:image" content="https://ductbench.com/ductbench-layout-social.webp">
+<meta name="twitter:image:alt" content="DuctBench 3D cutaway of the same floor plan showing ducts, grilles, walls, windows, and equipment">
+<link rel="stylesheet" href="ductbench-refresh.css">
 </head>
 <body class="guide-page"><header><div class="container nav">
 <a href="./" class="brand"><img class="brand-logo" src="db-mark.webp" alt="" width="62" height="62"><span class="brand-name">DuctBench</span></a>
@@ -27,7 +45,7 @@
 <p id="calculator-basis">Velocity-based estimate. Use your duct material and supplier’s listed sizes, then check friction loss, available static pressure, and installation clearance for the job.</p>
 </section>
 <section aria-labelledby="step-1"><h2 id="step-1">Try the free round-duct calculator</h2><p>Leave <strong>Airflow</strong> at 600 CFM and <strong>Maximum velocity</strong> at 600 FPM. The calculator returns a theoretical minimum inside diameter of about 13.54 inches. If a 14-inch inside diameter is available, enter 14 in <strong>Existing inside diameter</strong> to check it. At 600 CFM, the velocity is about 561 FPM.</p><p>CFM is the volume of air moved per minute. FPM is its speed through the duct. The calculator divides airflow by velocity to find the needed area, then converts that area to a round diameter.</p></section><section aria-labelledby="step-2"><h2 id="step-2">Size a proposed duct in DuctBench</h2><ol><li>Open <strong>Tools → Duct Sizing &amp; Check</strong> and choose <strong>Size a duct</strong>. Select <strong>Duct size from CFM</strong>.</li><li>Choose the duct type and run type. Enter the target airflow, select the velocity setting, and enter a job-specific limit where needed. For lined or wrapped duct, check how the tool treats insulation and inside dimensions.</li><li>Read the calculated size and velocity. Confirm actual available sizes and check the candidate for friction and fit.</li></ol><figure class="guide-screenshot"><a href="current-duct-sizing.webp"><img src="current-duct-sizing.webp" alt="DuctBench sizing controls and result area" loading="lazy"></a><figcaption>The sizing workspace calculates from airflow or from an entered size. Select the image to open it full size.</figcaption></figure></section><section aria-labelledby="step-3"><h2 id="step-3">Check an existing duct</h2><ol><li>Choose <strong>Check a duct</strong>. Select supply or return, duct shape, construction, and branch or trunk. Enter the measured inside dimensions.</li><li>Select the airflow source. Use <strong>Enter CFM</strong> when you already know the target. If you use <strong>System tonnage</strong>, review the airflow-per-ton assumption and use the design airflow assigned to the specific branch when you have it.</li><li>Read the existing and calculated duct comparisons. If the existing duct exceeds the selected velocity limit, check the airflow input and compare a larger or differently shaped option.</li></ol><figure class="guide-screenshot"><a href="current-duct-check.webp"><img src="current-duct-check.webp" alt="DuctBench check screen comparing measured and calculated duct sizes" loading="lazy"></a><figcaption>Use the existing-duct result to assess the run you measured. Select the image to open it full size.</figcaption></figure></section><section aria-labelledby="step-4"><h2 id="step-4">Check friction, static pressure, and fit</h2><p>Open <strong>Friction &amp; Fit</strong> to compare options at the same airflow and review friction loss. Check the run length, fittings, and material so the comparison reflects the installation. In <strong>Static Pressure</strong>, use the design budget to review the pressure available to the duct system, or choose <strong>Measured Static</strong> to record field readings and retest results.</p><p>Before selecting a route, open the <a href="joist-bay-duct-clearance">clearance guide</a>. Capacity depends on the air path through the duct. Installation fit depends on the outside profile and available opening.</p></section><section aria-labelledby="step-5"><h2 id="step-5">Common sizing questions</h2><details><summary>Can I use the system CFM for every branch?</summary><p>Use the design CFM assigned to the branch. Use the total system airflow for a segment that actually carries the total.</p></details><details><summary>Why do two shapes at the same CFM give different results?</summary><p>Velocity depends on inside area, and friction also depends on shape, size, and construction. Compare candidates at the same design airflow.</p></details><details><summary>Why does the measured duct fit check need a different size?</summary><p>Enter the inside dimensions for airflow and the finished outside dimensions for clearance.</p></details></section>
-<h2>Related guides</h2><p><a href="joist-bay-duct-clearance">Duct Fit &amp; Joist-Bay Clearance</a> · <a href="trunk-and-branch-duct-layout">Trunk &amp; Branch Duct Layout</a> · <a href="hvac-job-reports">Branded HVAC Job Reports</a></p></article></div></main>
+<h2>Related guides</h2><p>Once you have the duct dimensions, use the <a href="/sheet-metal-duct-area-takeoff">sheet-metal duct area calculator</a> to total surface area and prepare a fitting takeoff.</p><p><a href="joist-bay-duct-clearance">Duct Fit &amp; Joist-Bay Clearance</a> · <a href="trunk-and-branch-duct-layout">Trunk &amp; Branch Duct Layout</a> · <a href="hvac-job-reports">Branded HVAC Job Reports</a></p></article></div></main>
 <footer>
     <div class="container foot-row">
       <div class="brand">
@@ -37,8 +55,8 @@
       <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
         <div>© 2026 DuctBench · All rights reserved</div>
         <div class="foot-links">
-          <a href="./#terms">Terms &amp; Conditions</a>
-          <a href="./#privacy">Privacy Policy</a>
+          <a href="/terms/">Terms &amp; Conditions</a>
+          <a href="/privacy/">Privacy Policy</a>
         </div>
       </div>
       <div><a href="https://dashboard.ductbench.com/" style="color:var(--accent-soft);font-weight:600">Open App →</a></div>

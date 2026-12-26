@@ -1,0 +1,31 @@
+.db-layout-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+  margin: 1.5rem 0 2rem;
+}
+.db-layout-pair figure { margin: 0; }
+.db-layout-pair img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #bdd0de;
+  border-radius: 14px;
+}
+.db-layout-pair figcaption { margin-top: .65rem; }
+.db-layout-pair figcaption strong { display: block; }
+.db-relnotes { padding-block: clamp(2rem, 5vw, 4rem); }
+.db-relnotes ul { padding-inline-start: 1.25rem; }
+.db-relnotes li + li { margin-top: .6rem; }
+.db-guide-image { margin: 1.5rem 0; }
+.db-guide-image img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.db-guide-image figcaption { margin-top: .5rem; }
+.db-faq details { border-bottom: 1px solid #bdd0de; padding: .75rem 0; }
+.db-faq summary { font-weight: 700; cursor: pointer; }
+.db-faq details p { margin-block: .55rem 0; }
+#features .guide-links a.db-takeoff-link { grid-column: 1 / -1; }
+@media (max-width: 560px) {
+  .db-layout-pair { grid-template-columns: minmax(0, 1fr); }
+}
+.shot-frame img[src="ductbench-2d-duct-plan.webp"] { object-position: center 66%; }
+.shot-frame img[src="ductbench-3d-duct-layout.webp"] { object-position: center 45%; }

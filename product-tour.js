@@ -13,12 +13,16 @@
       ['joist-bay-fit-preview.webp', 'Joist-bay fit check with a duct cross-section and clearance result']
     ],
     [
-      ['layout-detail.webp', laptop.alt],
-      ['room-sizing.webp', phone.alt]
+      ['ductbench-3d-ductwork-preview.webp', laptop.alt],
+      ['ductbench-2d-duct-plan.webp', phone.alt]
     ],
     [
       ['current-report.webp', 'Branded DuctBench report pages with duct layouts, takeoffs, and equipment diagrams'],
       ['shot-pro-5.png', 'Mobile-sized view of a DuctBench ductwork report']
+    ],
+    [
+      ['ductbench-sheet-metal-takeoff.webp', 'Round duct drawing and dimension fields in DuctBench Duct Area and Takeoff'],
+      ['ductbench-sheet-metal-takeoff.webp', 'DuctBench round duct fitting editor']
     ]
   ];
   let active = 1;
