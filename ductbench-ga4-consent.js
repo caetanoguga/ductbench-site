@@ -176,8 +176,14 @@
     prefButton = el('button','Analytics preferences','db-analytics-preferences');
     prefButton.type = 'button';
     prefButton.addEventListener('click',showPreferences);
-    const mount = document.querySelector('footer') || document.body;
-    mount.append(prefButton);
+    // Keep preferences directly below the legal links in the footer's center column.
+    // On other footer layouts, use a centered full-width row instead.
+    const footer = document.querySelector('footer');
+    const links = footer && footer.querySelector('.foot-links');
+    const prefRow = el('div','','db-analytics-preferences-row');
+    prefRow.append(prefButton);
+    if (links) links.insertAdjacentElement('afterend',prefRow);
+    else (footer || document.body).append(prefRow);
     document.body.append(banner);
 
     if (choice === 'granted') enable(); else disable();

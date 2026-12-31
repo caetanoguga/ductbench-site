@@ -22,6 +22,7 @@
 .db-analytics-choice:hover:not(:disabled) { background:#edf4fa; }
 .db-analytics-choice:disabled { opacity:.55; cursor:not-allowed; }
 .db-analytics-choice:focus-visible,.db-analytics-preferences:focus-visible,.db-analytics-policy a:focus-visible { outline:3px solid #2389c8; outline-offset:3px; }
+.db-analytics-preferences-row { display:flex; justify-content:center; align-items:center; width:100%; text-align:center; }
 .db-analytics-preferences { font:inherit; color:inherit; background:transparent; border:0; padding:5px 8px; text-decoration:underline; cursor:pointer; min-height:44px; }
 @media(max-width:600px) {
   .db-analytics-banner { flex-direction:column; align-items:stretch; padding:15px; }
