@@ -69,6 +69,43 @@
 <script src="/ductbench-conversion-events.js" defer></script>
 <link rel="stylesheet" href="/ductbench-ga4-consent.css">
 <script src="/ductbench-ga4-consent.js" defer></script>
+
+<style>
+/* Match the existing guide-panel visual system for both guide families. */
+#guides.db-guide-collection {
+  display:grid;
+  grid-template-columns:minmax(0, .78fr) minmax(0, 1.22fr);
+  align-items:center;
+  column-gap:clamp(22px,4vw,56px);
+  row-gap:clamp(18px,2.6vw,32px);
+}
+#guides .db-guide-heading {
+  display:flex; align-items:center; gap:clamp(10px,1.5vw,16px);
+  margin:0; min-width:0;
+  font-size:clamp(1.55rem,2.65vw,2.2rem);
+  font-weight:800; line-height:1.16; letter-spacing:-.035em;
+}
+#guides .db-guide-heading > .guide-icon {
+  flex:0 0 auto; width:clamp(28px,3.3vw,42px); height:clamp(28px,3.3vw,42px);
+}
+#guides .db-guide-heading > span { min-width:0; overflow-wrap:break-word; }
+#guides .db-guide-divider { grid-column:1/-1; height:1px; width:100%; background:rgba(16,51,80,.19); }
+#guides .db-guide-rows { min-width:0; width:100%; }
+#guides .db-guide-rows > a {
+  display:grid; grid-template-columns:24px minmax(0,1fr) auto; align-items:center;
+  gap:12px; min-height:46px; line-height:1.4; overflow-wrap:break-word;
+}
+#guides .db-guide-rows > a > .guide-icon { width:22px; height:22px; }
+#guides .db-guide-rows > a > span:last-child { justify-self:end; }
+#guides .db-guide-rows > a:focus-visible { outline:2px solid #135383; outline-offset:3px; border-radius:4px; }
+@media (max-width: 760px) {
+  #guides.db-guide-collection { grid-template-columns:minmax(0,1fr); row-gap:16px; }
+  #guides .db-guide-heading { font-size:clamp(1.4rem,5.2vw,1.8rem); }
+  #guides .db-guide-rows { border-left:0; padding-left:0; }
+  #guides .db-guide-rows > a { gap:10px; }
+  #guides .db-guide-divider { margin:4px 0; }
+}
+</style>
 </head>
 <body>
 
@@ -106,9 +143,9 @@
 <a class="feature-link" href="trunk-and-branch-duct-layout"><img class="feature-art feature-layout" src="layout-detail.webp" alt="Current DuctBench floor plan with duct sizes, runs, and room airflow" loading="lazy"><span class="feature-label"><span aria-hidden="true">▦</span> Room airflow &amp; layout</span></a>
 <a class="feature-link" href="hvac-job-reports"><img class="feature-art feature-report" src="current-report.webp" alt="Printed DuctBench report pages with a floor plan, joist fit and equipment layout" loading="lazy"><span class="feature-label"><span aria-hidden="true">▤</span> Branded PDF reports</span></a>
 </div>
-<div id="guides" class="guide-panel">
-<h2><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg> Duct sizing guides</h2>
-<div class="guide-links">
+<div id="guides" class="guide-panel db-guide-collection">
+<h2 class="db-guide-heading" id="duct-sizing-guides-title"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14"/></svg><span>Duct sizing guides</span></h2>
+<div class="guide-links db-guide-rows" role="group" aria-labelledby="duct-sizing-guides-title">
 <a href="joist-bay-duct-clearance"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 15-5 5 2-15 5zm0 9 15-5 5 2-15 5zM2 8v3l5 2 15-5V5M2 17v3l5 2 15-5v-3M7 13v6m12-10v4"/></svg><span>Check joist-bay clearance</span><span aria-hidden="true">→</span></a>
 <a href="trunk-and-branch-duct-layout"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 21v-6L3 8l3-3 6 6 6-6 3 3-7 7v6zM3 8l-1-1 3-3 1 1m12 0 1-1 3 3-1 1"/></svg><span>Plan trunk and branch ductwork</span><span aria-hidden="true">→</span></a>
 <a href="hvac-duct-sizing-calculator"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M10.5 10.8C7 8.5 7 3 12 3c4 0 5 4 2 6.5l-1 1m.7 2.8c4-2 8 .7 6.8 4.5-1.4 4.1-6.5 4.1-7.6-.2l-.3-3.6m-2 .1c.2 4-3.5 7.4-6.7 4.7-3.3-2.7-1-7 3.1-6.5l3 .1"/></svg><span>HVAC duct sizing calculator (CFM to diameter)</span><span aria-hidden="true">→</span></a>
@@ -118,7 +155,15 @@
 <span aria-hidden="true">→</span>
 </a>
 </div>
-<h3>More ductwork field guides</h3><ul><li><a href="/check-undersized-ductwork">How to Check for Undersized HVAC Ductwork</a></li><li><a href="/round-vs-rectangular-duct-sizing">Round vs. Rectangular Duct Sizing</a></li><li><a href="/flexible-duct-sizing-guide">Flexible Duct Sizing: HVAC Field Guide</a></li><li><a href="/return-air-duct-sizing-guide">HVAC Return Air Duct Sizing: Field Guide</a></li><li><a href="/duct-velocity-and-friction-rate">HVAC Duct Velocity and Friction Rate</a></li></ul></div>
+<div class="db-guide-divider" aria-hidden="true"></div>
+<h2 class="db-guide-heading" id="ductwork-field-guides-title"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8 9h8m-8 4h8m-8 4h5"/></svg><span>More ductwork field guides</span></h2>
+<div class="guide-links db-guide-rows" role="group" aria-labelledby="ductwork-field-guides-title">
+<a href="/check-undersized-ductwork"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h12v8H3zM3 10h12m1 7 3 3 4-5"/><circle cx="16.5" cy="13.5" r="1.5"/></svg><span>How to Check for Undersized HVAC Ductwork</span><span aria-hidden="true">→</span></a>
+<a href="/round-vs-rectangular-duct-sizing"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="12" r="4.5"/><rect x="14" y="7.5" width="8" height="9" rx="1"/></svg><span>Round vs. Rectangular Duct Sizing</span><span aria-hidden="true">→</span></a>
+<a href="/flexible-duct-sizing-guide"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h6a3 3 0 0 1 3 3v4a3 3 0 0 0 3 3h4v4h-5a6 6 0 0 1-6-6V9H4zM7 5v4m5-3-2 3m3 2-4 1m5 2-3 3m6-2v4"/></svg><span>Flexible Duct Sizing: HVAC Field Guide</span><span aria-hidden="true">→</span></a>
+<a href="/return-air-duct-sizing-guide"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="12" height="16" rx="1.5"/><path d="M6 8h6m-6 4h6m-6 4h6m15-4h-7m3-3-3 3 3 3"/></svg><span>HVAC Return Air Duct Sizing: Field Guide</span><span aria-hidden="true">→</span></a>
+<a href="/duct-velocity-and-friction-rate"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17a8 8 0 1 1 16 0H4Zm8-3 4-5M7 13h.01M12 9h.01M17 13h.01"/><circle cx="12" cy="14" r="1"/></svg><span>HVAC Duct Velocity and Friction Rate</span><span aria-hidden="true">→</span></a>
+</div></div>
 <section class="feature-inventory" aria-labelledby="inventory-heading">
 <header class="inventory-header">
 <h2 id="inventory-heading">DuctBench features</h2>

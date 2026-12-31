@@ -14,7 +14,7 @@
   const ROUTES = new Set(['/','/hvac-duct-sizing-calculator','/joist-bay-duct-clearance','/trunk-and-branch-duct-layout','/hvac-job-reports','/sheet-metal-duct-area-takeoff','/ductbench-field/sample-job','/check-undersized-ductwork','/round-vs-rectangular-duct-sizing','/flexible-duct-sizing-guide','/return-air-duct-sizing-guide','/duct-velocity-and-friction-rate']);
   const EVENT_NAMES = new Set(['app_store_cta_click','product_demo_click','sample_report_click','web_calculator_submit']);
   const PLACEMENTS = new Set(['header','footer','pricing','content','calculator']);
-  let choice = readChoice(), started = false, banner, prefButton, status;
+  let choice = readChoice(), started = false, banner, prefButton, status, previousFocus;
   function readChoice() {
     if (privacySignal) return 'denied';
     try {
@@ -125,10 +125,19 @@
     if (choice === 'granted') enable();
     else disable();
     banner.hidden = true;
-    prefButton.focus();
+    // Return focus only to the control that opened preferences, never jump to the footer.
+    const target = previousFocus;
+    previousFocus = null;
+    if (target && target !== document.body && target.isConnected && typeof target.focus === 'function') {
+      try { target.focus({preventScroll:true}); } catch (_) { /* Do not force scrolling on older browsers. */ }
+    }
     if (choice === 'denied' && oldStarted) location.reload();
   }
   function showPreferences() {
+    if (banner.hidden) {
+      const active = document.activeElement;
+      previousFocus = active && !banner.contains(active) ? active : null;
+    }
     banner.hidden = false;
     status.textContent = privacySignal
       ? 'Your browser privacy signal is enabled. Analytics remain off.'
