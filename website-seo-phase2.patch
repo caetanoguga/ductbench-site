@@ -1,0 +1,371 @@
+diff --git a/check-undersized-ductwork.html b/check-undersized-ductwork.html
+new file mode 100644
+index 0000000..65d0f36
+--- /dev/null
++++ b/check-undersized-ductwork.html
+@@ -0,0 +1,47 @@
++<!doctype html>
++<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>How to Check for Undersized HVAC Ductwork | DuctBench</title>
++<meta name="description" content="Check existing duct dimensions, airflow targets and pressure readings before recommending duct replacement.">
++<link rel="canonical" href="https://ductbench.com/check-undersized-ductwork">
++<link rel="icon" href="/db-mark.webp">
++<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/guide-walkthroughs.css"><link rel="stylesheet" href="/ductbench-refresh.css">
++<meta property="og:type" content="article"><meta property="og:site_name" content="DuctBench">
++<meta property="og:title" content="How to Check for Undersized HVAC Ductwork | DuctBench"><meta property="og:description" content="Check existing duct dimensions, airflow targets and pressure readings before recommending duct replacement."><meta property="og:url" content="https://ductbench.com/check-undersized-ductwork">
++<meta property="og:image" content="https://ductbench.com/ductbench-layout-social.webp"><meta property="og:image:alt" content="DuctBench duct layout">
++<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="How to Check for Undersized HVAC Ductwork | DuctBench"><meta name="twitter:description" content="Check existing duct dimensions, airflow targets and pressure readings before recommending duct replacement."><meta name="twitter:image" content="https://ductbench.com/ductbench-layout-social.webp">
++</head>
++<body class="guide-page"><header><div class="container nav">
++<a href="./" class="brand"><img class="brand-logo" src="db-mark.webp" alt="" width="62" height="62"><span class="brand-name">DuctBench</span></a>
++<nav class="nav-links" aria-label="Main navigation"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#pricing">Plans</a></nav>
++<div class="nav-actions"><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></div>
++</div></header>
++
++<main class="paper"><div class="container"><article><p><a href="/#guides">DuctBench guides</a></p>
++<h1>How to Check for Undersized HVAC Ductwork</h1><p class="guide-intro">When a room has poor airflow, a small duct is one possibility. Start by checking the actual air path instead of assuming the duct size is the only problem.</p>
++<p><a class="btn btn-primary" href="/hvac-duct-sizing-calculator">Try the duct sizing calculator</a> <a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></p>
++<section><h2>Document the existing run</h2><p>Record whether the run is supply or return, its inside dimensions, material, length, fittings and visible condition. Look for crushed or disconnected flex, obstructed grilles, closed dampers and damaged insulation. Record the room or area served so you can compare the correct target airflow.</p></section>
++<section><h2>Compare target airflow with the existing size</h2><p>Use the design airflow assigned to the run, not the whole system airflow unless the run carries it. In DuctBench, the existing duct check compares measured dimensions with a calculated sizing option. Review the velocity and sizing assumptions before interpreting the result.</p></section>
++<section><h2>Confirm the restriction before replacing ductwork</h2><p>A velocity comparison is a screening step, not a measurement of delivered airflow. Inspect accessible sections, verify airflow and pressure using appropriate field instruments, check the equipment and filter against manufacturer guidance, and review available static pressure. If the route needs replacement, compare candidate dimensions and available clearance.</p></section>
++<section><h2>Watch a real duct size comparison</h2><p>This approved DuctBench recording shows a comparison of duct sizes at the same airflow. <a href="https://www.youtube.com/shorts/60aU4YN5I_4">Watch Check Before You Replace on YouTube.</a></p></section><figure class="guide-screenshot"><a href="/current-duct-check.webp"><img src="/current-duct-check.webp" alt="Actual DuctBench existing duct check screen" loading="lazy"></a><figcaption>Actual DuctBench existing duct check screen. Select the image to open it full size.</figcaption></figure>
++<h2>Take the next step with DuctBench</h2><p>Bring your own job's airflow and measurements. Use the existing <a href="/hvac-duct-sizing-calculator">duct sizing walkthrough</a> to complete a sizing task, then review the <a href="/joist-bay-duct-clearance">duct clearance guide</a> and <a href="/trunk-and-branch-duct-layout">duct layout guide</a> as needed.</p>
++<p>DuctBench is a field planning and documentation tool, not a substitute for required engineering, approved design procedures or field verification.</p>
++<p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download DuctBench for iPhone and iPad</a></p>
++<h2>Related field guides</h2><ul><li><a href="/round-vs-rectangular-duct-sizing">Round vs. Rectangular Duct Sizing</a></li><li><a href="/flexible-duct-sizing-guide">Flexible Duct Sizing: HVAC Field Guide</a></li><li><a href="/return-air-duct-sizing-guide">HVAC Return Air Duct Sizing: Field Guide</a></li><li><a href="/duct-velocity-and-friction-rate">HVAC Duct Velocity and Friction Rate</a></li><li><a href="/sheet-metal-duct-area-takeoff">Sheet-metal duct area and takeoff</a></li></ul>
++</article></div></main>
++<footer>
++    <div class="container foot-row">
++      <div class="brand">
++        <div class="wordmark-media"><img src="wordmark.jpg" width="1584" height="672" loading="lazy" alt="DuctBench"></div>
++
++      </div>
++      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
++        <div>© 2026 DuctBench · All rights reserved</div>
++        <div class="foot-links">
++          <a href="/terms/">Terms &amp; Conditions</a>
++          <a href="/privacy/">Privacy Policy</a>
++        </div>
++      </div>
++      <div><a href="https://apps.apple.com/us/app/ductbench/id6846629318" style="color:var(--accent-soft);font-weight:600">Download on the App Store</a></div>
++    </div>
++  </footer>
++</body></html>
+\ No newline at end of file
+diff --git a/duct-velocity-and-friction-rate.html b/duct-velocity-and-friction-rate.html
+new file mode 100644
+index 0000000..18a7458
+--- /dev/null
++++ b/duct-velocity-and-friction-rate.html
+@@ -0,0 +1,47 @@
++<!doctype html>
++<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>HVAC Duct Velocity and Friction Rate | DuctBench</title>
++<meta name="description" content="Understand the difference between air velocity and friction rate, and why both matter when sizing an HVAC duct.">
++<link rel="canonical" href="https://ductbench.com/duct-velocity-and-friction-rate">
++<link rel="icon" href="/db-mark.webp">
++<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/guide-walkthroughs.css"><link rel="stylesheet" href="/ductbench-refresh.css">
++<meta property="og:type" content="article"><meta property="og:site_name" content="DuctBench">
++<meta property="og:title" content="HVAC Duct Velocity and Friction Rate | DuctBench"><meta property="og:description" content="Understand the difference between air velocity and friction rate, and why both matter when sizing an HVAC duct."><meta property="og:url" content="https://ductbench.com/duct-velocity-and-friction-rate">
++<meta property="og:image" content="https://ductbench.com/ductbench-layout-social.webp"><meta property="og:image:alt" content="DuctBench duct layout">
++<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HVAC Duct Velocity and Friction Rate | DuctBench"><meta name="twitter:description" content="Understand the difference between air velocity and friction rate, and why both matter when sizing an HVAC duct."><meta name="twitter:image" content="https://ductbench.com/ductbench-layout-social.webp">
++</head>
++<body class="guide-page"><header><div class="container nav">
++<a href="./" class="brand"><img class="brand-logo" src="db-mark.webp" alt="" width="62" height="62"><span class="brand-name">DuctBench</span></a>
++<nav class="nav-links" aria-label="Main navigation"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#pricing">Plans</a></nav>
++<div class="nav-actions"><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></div>
++</div></header>
++
++<main class="paper"><div class="container"><article><p><a href="/#guides">DuctBench guides</a></p>
++<h1>HVAC Duct Velocity and Friction Rate</h1><p class="guide-intro">Velocity and friction rate answer different questions. A useful sizing workflow considers both, alongside the available pressure and the actual duct installation.</p>
++<p><a class="btn btn-primary" href="/hvac-duct-sizing-calculator">Try the duct sizing calculator</a> <a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></p>
++<section><h2>Velocity: how fast the air moves</h2><p>Velocity is airflow divided by the usable inside cross-sectional area. At the same airflow, reducing that area increases average velocity. The appropriate target depends on the application, design constraints and equipment requirements.</p></section>
++<section><h2>Friction rate: pressure loss along a run</h2><p>Friction rate describes distributed pressure loss per unit length. Material, dimensions, shape and airflow affect it. Fittings and other components also add losses; use appropriate data and the chosen calculation method to account for them without double counting.</p></section>
++<section><h2>Available static pressure: the system constraint</h2><p>Review the equipment performance data and the pressure needed by filters, coils and other components as applicable. Use the remaining duct pressure budget with the design method, run lengths and fitting losses. An arbitrary friction target is not a substitute for a job-specific design.</p></section>
++<section><h2>Put the checks together</h2><p>Start with the target airflow and a candidate size. Check velocity, friction and route fit, then verify against the design and measured performance. The public DuctBench round-duct calculator is a velocity-based estimate, not a complete friction or static-pressure calculation.</p></section>
++<h2>Take the next step with DuctBench</h2><p>Bring your own job's airflow and measurements. Use the existing <a href="/hvac-duct-sizing-calculator">duct sizing walkthrough</a> to complete a sizing task, then review the <a href="/joist-bay-duct-clearance">duct clearance guide</a> and <a href="/trunk-and-branch-duct-layout">duct layout guide</a> as needed.</p>
++<p>DuctBench is a field planning and documentation tool, not a substitute for required engineering, approved design procedures or field verification.</p>
++<p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download DuctBench for iPhone and iPad</a></p>
++<h2>Related field guides</h2><ul><li><a href="/check-undersized-ductwork">How to Check for Undersized HVAC Ductwork</a></li><li><a href="/round-vs-rectangular-duct-sizing">Round vs. Rectangular Duct Sizing</a></li><li><a href="/flexible-duct-sizing-guide">Flexible Duct Sizing: HVAC Field Guide</a></li><li><a href="/return-air-duct-sizing-guide">HVAC Return Air Duct Sizing: Field Guide</a></li><li><a href="/sheet-metal-duct-area-takeoff">Sheet-metal duct area and takeoff</a></li></ul>
++</article></div></main>
++<footer>
++    <div class="container foot-row">
++      <div class="brand">
++        <div class="wordmark-media"><img src="wordmark.jpg" width="1584" height="672" loading="lazy" alt="DuctBench"></div>
++
++      </div>
++      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
++        <div>© 2026 DuctBench · All rights reserved</div>
++        <div class="foot-links">
++          <a href="/terms/">Terms &amp; Conditions</a>
++          <a href="/privacy/">Privacy Policy</a>
++        </div>
++      </div>
++      <div><a href="https://apps.apple.com/us/app/ductbench/id6846629318" style="color:var(--accent-soft);font-weight:600">Download on the App Store</a></div>
++    </div>
++  </footer>
++</body></html>
+\ No newline at end of file
+diff --git a/flexible-duct-sizing-guide.html b/flexible-duct-sizing-guide.html
+new file mode 100644
+index 0000000..3dd1647
+--- /dev/null
++++ b/flexible-duct-sizing-guide.html
+@@ -0,0 +1,47 @@
++<!doctype html>
++<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Flexible Duct Sizing: HVAC Field Guide | DuctBench</title>
++<meta name="description" content="Learn what to check when planning flexible duct runs, from design airflow and inside diameter to routing and friction.">
++<link rel="canonical" href="https://ductbench.com/flexible-duct-sizing-guide">
++<link rel="icon" href="/db-mark.webp">
++<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/guide-walkthroughs.css"><link rel="stylesheet" href="/ductbench-refresh.css">
++<meta property="og:type" content="article"><meta property="og:site_name" content="DuctBench">
++<meta property="og:title" content="Flexible Duct Sizing: HVAC Field Guide | DuctBench"><meta property="og:description" content="Learn what to check when planning flexible duct runs, from design airflow and inside diameter to routing and friction."><meta property="og:url" content="https://ductbench.com/flexible-duct-sizing-guide">
++<meta property="og:image" content="https://ductbench.com/ductbench-layout-social.webp"><meta property="og:image:alt" content="DuctBench duct layout">
++<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Flexible Duct Sizing: HVAC Field Guide | DuctBench"><meta name="twitter:description" content="Learn what to check when planning flexible duct runs, from design airflow and inside diameter to routing and friction."><meta name="twitter:image" content="https://ductbench.com/ductbench-layout-social.webp">
++</head>
++<body class="guide-page"><header><div class="container nav">
++<a href="./" class="brand"><img class="brand-logo" src="db-mark.webp" alt="" width="62" height="62"><span class="brand-name">DuctBench</span></a>
++<nav class="nav-links" aria-label="Main navigation"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#pricing">Plans</a></nav>
++<div class="nav-actions"><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></div>
++</div></header>
++
++<main class="paper"><div class="container"><article><p><a href="/#guides">DuctBench guides</a></p>
++<h1>Flexible Duct Sizing: HVAC Field Guide</h1><p class="guide-intro">Flexible ductwork needs more than a nominal diameter. Route quality, fittings and installation conditions affect how air moves through the run.</p>
++<p><a class="btn btn-primary" href="/hvac-duct-sizing-calculator">Try the duct sizing calculator</a> <a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></p>
++<section><h2>Gather the information before sizing</h2><p>Identify the room airflow requirement, duct material and inside diameter. Record the actual path length, connections, bends and available installation clearance. Review the duct manufacturer’s sizing and installation instructions.</p></section>
++<section><h2>Account for the installed condition</h2><p>Check for compression, tight bends, sagging, kinks and damaged connections. Do not assume that a nominal flex diameter performs the same as rigid round metal at the same airflow. Use the appropriate friction data for the product and installed condition.</p></section>
++<section><h2>Review the candidate size and route</h2><p>Use the sizing calculator as an initial velocity-based round-duct estimate, then compare friction using appropriate material data and the complete route. Confirm the available pressure and the finished outside dimensions, including insulation.</p></section>
++<section><h2>Verify performance after installation</h2><p>Inspect supports and routing according to product requirements. Measure delivered airflow and pressure where appropriate, then document the final run and any changes. A calculated size alone does not confirm installed performance.</p></section>
++<h2>Take the next step with DuctBench</h2><p>Bring your own job's airflow and measurements. Use the existing <a href="/hvac-duct-sizing-calculator">duct sizing walkthrough</a> to complete a sizing task, then review the <a href="/joist-bay-duct-clearance">duct clearance guide</a> and <a href="/trunk-and-branch-duct-layout">duct layout guide</a> as needed.</p>
++<p>DuctBench is a field planning and documentation tool, not a substitute for required engineering, approved design procedures or field verification.</p>
++<p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download DuctBench for iPhone and iPad</a></p>
++<h2>Related field guides</h2><ul><li><a href="/check-undersized-ductwork">How to Check for Undersized HVAC Ductwork</a></li><li><a href="/round-vs-rectangular-duct-sizing">Round vs. Rectangular Duct Sizing</a></li><li><a href="/return-air-duct-sizing-guide">HVAC Return Air Duct Sizing: Field Guide</a></li><li><a href="/duct-velocity-and-friction-rate">HVAC Duct Velocity and Friction Rate</a></li><li><a href="/sheet-metal-duct-area-takeoff">Sheet-metal duct area and takeoff</a></li></ul>
++</article></div></main>
++<footer>
++    <div class="container foot-row">
++      <div class="brand">
++        <div class="wordmark-media"><img src="wordmark.jpg" width="1584" height="672" loading="lazy" alt="DuctBench"></div>
++
++      </div>
++      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
++        <div>© 2026 DuctBench · All rights reserved</div>
++        <div class="foot-links">
++          <a href="/terms/">Terms &amp; Conditions</a>
++          <a href="/privacy/">Privacy Policy</a>
++        </div>
++      </div>
++      <div><a href="https://apps.apple.com/us/app/ductbench/id6846629318" style="color:var(--accent-soft);font-weight:600">Download on the App Store</a></div>
++    </div>
++  </footer>
++</body></html>
+\ No newline at end of file
+diff --git a/hvac-duct-sizing-calculator.html b/hvac-duct-sizing-calculator.html
+index 4ed5d38..0f21420 100644
+--- a/hvac-duct-sizing-calculator.html
++++ b/hvac-duct-sizing-calculator.html
+@@ -51,7 +51,7 @@
+ <p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download DuctBench for iPhone and iPad</a></p>
+ </section>
+ <section aria-labelledby="step-1"><h2 id="step-1">Try the free round-duct calculator</h2><p>Leave <strong>Airflow</strong> at 600 CFM and <strong>Maximum velocity</strong> at 600 FPM. The calculator returns a theoretical minimum inside diameter of about 13.54 inches. If a 14-inch inside diameter is available, enter 14 in <strong>Existing inside diameter</strong> to check it. At 600 CFM, the velocity is about 561 FPM.</p><p>CFM is the volume of air moved per minute. FPM is its speed through the duct. The calculator divides airflow by velocity to find the needed area, then converts that area to a round diameter.</p></section><section aria-labelledby="step-2"><h2 id="step-2">Size a proposed duct in DuctBench</h2><ol><li>Open <strong>Tools → Duct Sizing &amp; Check</strong> and choose <strong>Size a duct</strong>. Select <strong>Duct size from CFM</strong>.</li><li>Choose the duct type and run type. Enter the target airflow, select the velocity setting, and enter a job-specific limit where needed. For lined or wrapped duct, check how the tool treats insulation and inside dimensions.</li><li>Read the calculated size and velocity. Confirm actual available sizes and check the candidate for friction and fit.</li></ol><figure class="guide-screenshot"><a href="current-duct-sizing.webp"><img src="current-duct-sizing.webp" alt="DuctBench sizing controls and result area" loading="lazy"></a><figcaption>The sizing workspace calculates from airflow or from an entered size. Select the image to open it full size.</figcaption></figure></section><section aria-labelledby="step-3"><h2 id="step-3">Check an existing duct</h2><ol><li>Choose <strong>Check a duct</strong>. Select supply or return, duct shape, construction, and branch or trunk. Enter the measured inside dimensions.</li><li>Select the airflow source. Use <strong>Enter CFM</strong> when you already know the target. If you use <strong>System tonnage</strong>, review the airflow-per-ton assumption and use the design airflow assigned to the specific branch when you have it.</li><li>Read the existing and calculated duct comparisons. If the existing duct exceeds the selected velocity limit, check the airflow input and compare a larger or differently shaped option.</li></ol><figure class="guide-screenshot"><a href="current-duct-check.webp"><img src="current-duct-check.webp" alt="DuctBench check screen comparing measured and calculated duct sizes" loading="lazy"></a><figcaption>Use the existing-duct result to assess the run you measured. Select the image to open it full size.</figcaption></figure></section><section aria-labelledby="step-4"><h2 id="step-4">Check friction, static pressure, and fit</h2><p>Open <strong>Friction &amp; Fit</strong> to compare options at the same airflow and review friction loss. Check the run length, fittings, and material so the comparison reflects the installation. In <strong>Static Pressure</strong>, use the design budget to review the pressure available to the duct system, or choose <strong>Measured Static</strong> to record field readings and retest results.</p><p>Before selecting a route, open the <a href="joist-bay-duct-clearance">clearance guide</a>. Capacity depends on the air path through the duct. Installation fit depends on the outside profile and available opening.</p></section><section aria-labelledby="step-5"><h2 id="step-5">Common sizing questions</h2><details><summary>Can I use the system CFM for every branch?</summary><p>Use the design CFM assigned to the branch. Use the total system airflow for a segment that actually carries the total.</p></details><details><summary>Why do two shapes at the same CFM give different results?</summary><p>Velocity depends on inside area, and friction also depends on shape, size, and construction. Compare candidates at the same design airflow.</p></details><details><summary>Why does the measured duct fit check need a different size?</summary><p>Enter the inside dimensions for airflow and the finished outside dimensions for clearance.</p></details></section>
+-<h2>Related guides</h2><p>Once you have the duct dimensions, use the <a href="/sheet-metal-duct-area-takeoff">sheet-metal duct area calculator</a> to total surface area and prepare a fitting takeoff.</p><p><a href="joist-bay-duct-clearance">Duct Fit &amp; Joist-Bay Clearance</a> · <a href="trunk-and-branch-duct-layout">Trunk &amp; Branch Duct Layout</a> · <a href="hvac-job-reports">Branded HVAC Job Reports</a></p><p>DuctBench is a ductwork planning and field documentation tool. DuctBench is not ACCA-approved. Use approved software for permit-required Manual J load calculations and Manual D duct designs.</p>
++<h2>Related guides</h2><ul><li><a href="/check-undersized-ductwork">How to Check for Undersized HVAC Ductwork</a></li><li><a href="/round-vs-rectangular-duct-sizing">Round vs. Rectangular Duct Sizing</a></li><li><a href="/flexible-duct-sizing-guide">Flexible Duct Sizing: HVAC Field Guide</a></li><li><a href="/return-air-duct-sizing-guide">HVAC Return Air Duct Sizing: Field Guide</a></li><li><a href="/duct-velocity-and-friction-rate">HVAC Duct Velocity and Friction Rate</a></li></ul><p>Once you have the duct dimensions, use the <a href="/sheet-metal-duct-area-takeoff">sheet-metal duct area calculator</a> to total surface area and prepare a fitting takeoff.</p><p><a href="joist-bay-duct-clearance">Duct Fit &amp; Joist-Bay Clearance</a> · <a href="trunk-and-branch-duct-layout">Trunk &amp; Branch Duct Layout</a> · <a href="hvac-job-reports">Branded HVAC Job Reports</a></p><p>DuctBench is a ductwork planning and field documentation tool. DuctBench is not ACCA-approved. Use approved software for permit-required Manual J load calculations and Manual D duct designs.</p>
+ <p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></p>
+ </article></div></main>
+ <footer>
+diff --git a/index.html b/index.html
+index d34a0df..4ef38c3 100644
+--- a/index.html
++++ b/index.html
+@@ -107,13 +107,14 @@
+ <div class="guide-links">
+ <a href="joist-bay-duct-clearance"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 15-5 5 2-15 5zm0 9 15-5 5 2-15 5zM2 8v3l5 2 15-5V5M2 17v3l5 2 15-5v-3M7 13v6m12-10v4"/></svg><span>Check joist-bay clearance</span><span aria-hidden="true">→</span></a>
+ <a href="trunk-and-branch-duct-layout"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 21v-6L3 8l3-3 6 6 6-6 3 3-7 7v6zM3 8l-1-1 3-3 1 1m12 0 1-1 3 3-1 1"/></svg><span>Plan trunk and branch ductwork</span><span aria-hidden="true">→</span></a>
+-<a href="hvac-duct-sizing-calculator"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M10.5 10.8C7 8.5 7 3 12 3c4 0 5 4 2 6.5l-1 1m.7 2.8c4-2 8 .7 6.8 4.5-1.4 4.1-6.5 4.1-7.6-.2l-.3-3.6m-2 .1c.2 4-3.5 7.4-6.7 4.7-3.3-2.7-1-7 3.1-6.5l3 .1"/></svg><span>Estimate airflow from system tonnage</span><span aria-hidden="true">→</span></a>
++<a href="hvac-duct-sizing-calculator"><svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2"/><path d="M10.5 10.8C7 8.5 7 3 12 3c4 0 5 4 2 6.5l-1 1m.7 2.8c4-2 8 .7 6.8 4.5-1.4 4.1-6.5 4.1-7.6-.2l-.3-3.6m-2 .1c.2 4-3.5 7.4-6.7 4.7-3.3-2.7-1-7 3.1-6.5l3 .1"/></svg><span>HVAC duct sizing calculator (CFM to diameter)</span><span aria-hidden="true">→</span></a>
+ <a href="sheet-metal-duct-area-takeoff" class="db-takeoff-link">
+ <svg class="guide-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14H4zM8 5v4m4-4v3m4-3v4"/></svg>
+ <span class="db-takeoff-guide-copy"><span>Calculate sheet-metal duct area and build a takeoff</span></span>
+ <span aria-hidden="true">→</span>
+ </a>
+-</div></div>
++</div>
++<h3>More ductwork field guides</h3><ul><li><a href="/check-undersized-ductwork">How to Check for Undersized HVAC Ductwork</a></li><li><a href="/round-vs-rectangular-duct-sizing">Round vs. Rectangular Duct Sizing</a></li><li><a href="/flexible-duct-sizing-guide">Flexible Duct Sizing: HVAC Field Guide</a></li><li><a href="/return-air-duct-sizing-guide">HVAC Return Air Duct Sizing: Field Guide</a></li><li><a href="/duct-velocity-and-friction-rate">HVAC Duct Velocity and Friction Rate</a></li></ul></div>
+ <section class="feature-inventory" aria-labelledby="inventory-heading">
+ <header class="inventory-header">
+ <h2 id="inventory-heading">DuctBench features</h2>
+diff --git a/return-air-duct-sizing-guide.html b/return-air-duct-sizing-guide.html
+new file mode 100644
+index 0000000..63ecee1
+--- /dev/null
++++ b/return-air-duct-sizing-guide.html
+@@ -0,0 +1,47 @@
++<!doctype html>
++<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>HVAC Return Air Duct Sizing: Field Guide | DuctBench</title>
++<meta name="description" content="Plan return-air duct sizes using the airflow served, grille and filter restrictions, duct route and pressure budget.">
++<link rel="canonical" href="https://ductbench.com/return-air-duct-sizing-guide">
++<link rel="icon" href="/db-mark.webp">
++<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/guide-walkthroughs.css"><link rel="stylesheet" href="/ductbench-refresh.css">
++<meta property="og:type" content="article"><meta property="og:site_name" content="DuctBench">
++<meta property="og:title" content="HVAC Return Air Duct Sizing: Field Guide | DuctBench"><meta property="og:description" content="Plan return-air duct sizes using the airflow served, grille and filter restrictions, duct route and pressure budget."><meta property="og:url" content="https://ductbench.com/return-air-duct-sizing-guide">
++<meta property="og:image" content="https://ductbench.com/ductbench-layout-social.webp"><meta property="og:image:alt" content="DuctBench duct layout">
++<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HVAC Return Air Duct Sizing: Field Guide | DuctBench"><meta name="twitter:description" content="Plan return-air duct sizes using the airflow served, grille and filter restrictions, duct route and pressure budget."><meta name="twitter:image" content="https://ductbench.com/ductbench-layout-social.webp">
++</head>
++<body class="guide-page"><header><div class="container nav">
++<a href="./" class="brand"><img class="brand-logo" src="db-mark.webp" alt="" width="62" height="62"><span class="brand-name">DuctBench</span></a>
++<nav class="nav-links" aria-label="Main navigation"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#pricing">Plans</a></nav>
++<div class="nav-actions"><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></div>
++</div></header>
++
++<main class="paper"><div class="container"><article><p><a href="/#guides">DuctBench guides</a></p>
++<h1>HVAC Return Air Duct Sizing: Field Guide</h1><p class="guide-intro">Return airflow matters as much as supply airflow. Start with the system design and determine which portions of the return path carry which airflow.</p>
++<p><a class="btn btn-primary" href="/hvac-duct-sizing-calculator">Try the duct sizing calculator</a> <a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></p>
++<section><h2>Identify the air path</h2><p>Trace the return from the occupied space to the equipment. Note grilles, filter locations, transfer paths, duct connections and common trunks. Use the design airflow assigned to each section and reconcile combined paths with the system design.</p></section>
++<section><h2>Review the duct, grille and filter separately</h2><p>The return duct, grille and filter each have their own sizing and pressure considerations. Nominal grille dimensions do not directly establish usable free area. Review manufacturer pressure-drop data and the equipment requirements rather than using a single face-velocity rule for every component.</p></section>
++<section><h2>Check clearance and service access</h2><p>Use the internal duct dimensions for airflow comparison and the finished outer dimensions for installation fit. Verify clear access for filter replacement and service before choosing a routing option.</p></section>
++<section><h2>Document and verify</h2><p>Use the DuctBench sizing guide to record and compare candidate duct sizes. Verify measured airflow, static pressure and the actual return path before concluding that a design is adequate.</p></section>
++<h2>Take the next step with DuctBench</h2><p>Bring your own job's airflow and measurements. Use the existing <a href="/hvac-duct-sizing-calculator">duct sizing walkthrough</a> to complete a sizing task, then review the <a href="/joist-bay-duct-clearance">duct clearance guide</a> and <a href="/trunk-and-branch-duct-layout">duct layout guide</a> as needed.</p>
++<p>DuctBench is a field planning and documentation tool, not a substitute for required engineering, approved design procedures or field verification.</p>
++<p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download DuctBench for iPhone and iPad</a></p>
++<h2>Related field guides</h2><ul><li><a href="/check-undersized-ductwork">How to Check for Undersized HVAC Ductwork</a></li><li><a href="/round-vs-rectangular-duct-sizing">Round vs. Rectangular Duct Sizing</a></li><li><a href="/flexible-duct-sizing-guide">Flexible Duct Sizing: HVAC Field Guide</a></li><li><a href="/duct-velocity-and-friction-rate">HVAC Duct Velocity and Friction Rate</a></li><li><a href="/sheet-metal-duct-area-takeoff">Sheet-metal duct area and takeoff</a></li></ul>
++</article></div></main>
++<footer>
++    <div class="container foot-row">
++      <div class="brand">
++        <div class="wordmark-media"><img src="wordmark.jpg" width="1584" height="672" loading="lazy" alt="DuctBench"></div>
++
++      </div>
++      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
++        <div>© 2026 DuctBench · All rights reserved</div>
++        <div class="foot-links">
++          <a href="/terms/">Terms &amp; Conditions</a>
++          <a href="/privacy/">Privacy Policy</a>
++        </div>
++      </div>
++      <div><a href="https://apps.apple.com/us/app/ductbench/id6846629318" style="color:var(--accent-soft);font-weight:600">Download on the App Store</a></div>
++    </div>
++  </footer>
++</body></html>
+\ No newline at end of file
+diff --git a/round-vs-rectangular-duct-sizing.html b/round-vs-rectangular-duct-sizing.html
+new file mode 100644
+index 0000000..808a4ee
+--- /dev/null
++++ b/round-vs-rectangular-duct-sizing.html
+@@ -0,0 +1,47 @@
++<!doctype html>
++<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
++<title>Round vs. Rectangular Duct Sizing | DuctBench</title>
++<meta name="description" content="Compare round and rectangular duct options by inside area, velocity, friction and installation clearance.">
++<link rel="canonical" href="https://ductbench.com/round-vs-rectangular-duct-sizing">
++<link rel="icon" href="/db-mark.webp">
++<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/design.css"><link rel="stylesheet" href="/guide-walkthroughs.css"><link rel="stylesheet" href="/ductbench-refresh.css">
++<meta property="og:type" content="article"><meta property="og:site_name" content="DuctBench">
++<meta property="og:title" content="Round vs. Rectangular Duct Sizing | DuctBench"><meta property="og:description" content="Compare round and rectangular duct options by inside area, velocity, friction and installation clearance."><meta property="og:url" content="https://ductbench.com/round-vs-rectangular-duct-sizing">
++<meta property="og:image" content="https://ductbench.com/ductbench-layout-social.webp"><meta property="og:image:alt" content="DuctBench duct layout">
++<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Round vs. Rectangular Duct Sizing | DuctBench"><meta name="twitter:description" content="Compare round and rectangular duct options by inside area, velocity, friction and installation clearance."><meta name="twitter:image" content="https://ductbench.com/ductbench-layout-social.webp">
++</head>
++<body class="guide-page"><header><div class="container nav">
++<a href="./" class="brand"><img class="brand-logo" src="db-mark.webp" alt="" width="62" height="62"><span class="brand-name">DuctBench</span></a>
++<nav class="nav-links" aria-label="Main navigation"><a href="./#features">Features</a><a href="./#guides">Guides</a><a href="./#pricing">Plans</a></nav>
++<div class="nav-actions"><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></div>
++</div></header>
++
++<main class="paper"><div class="container"><article><p><a href="/#guides">DuctBench guides</a></p>
++<h1>Round vs. Rectangular Duct Sizing</h1><p class="guide-intro">The right duct shape depends on the airflow requirement, available space and pressure budget. Compare candidates at the same target airflow before deciding what to install.</p>
++<p><a class="btn btn-primary" href="/hvac-duct-sizing-calculator">Try the duct sizing calculator</a> <a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></p>
++<section><h2>Start with the inside dimensions</h2><p>Round and rectangular duct sizes describe different shapes. Compare usable internal air area, taking lining into account. Equal area gives equal average velocity for the same airflow, but does not establish equal friction loss.</p></section>
++<section><h2>Check the route, not just the opening</h2><p>A rectangular option may suit a shallow opening while another shape may be easier to route in a different location. Measure the finished outside profile, insulation, fittings and installation access. A duct that passes a theoretical fit check may still be difficult to install.</p></section>
++<section><h2>Compare friction and available pressure</h2><p>Review material, actual lengths, fittings and transitions. Avoid using an area-only conversion as a final equivalent friction size. Use the job-specific pressure budget and an appropriate duct design method.</p></section>
++<section><h2>Compare options in DuctBench</h2><p>Open the duct sizing guide to review the existing size and calculated sizing workflow. Keep design airflow consistent as you compare candidates, then review the clearance guide for installation fit.</p></section><figure class="guide-screenshot"><a href="/current-duct-sizing.webp"><img src="/current-duct-sizing.webp" alt="Actual DuctBench sizing workspace" loading="lazy"></a><figcaption>Actual DuctBench sizing workspace. Select the image to open it full size.</figcaption></figure>
++<h2>Take the next step with DuctBench</h2><p>Bring your own job's airflow and measurements. Use the existing <a href="/hvac-duct-sizing-calculator">duct sizing walkthrough</a> to complete a sizing task, then review the <a href="/joist-bay-duct-clearance">duct clearance guide</a> and <a href="/trunk-and-branch-duct-layout">duct layout guide</a> as needed.</p>
++<p>DuctBench is a field planning and documentation tool, not a substitute for required engineering, approved design procedures or field verification.</p>
++<p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download DuctBench for iPhone and iPad</a></p>
++<h2>Related field guides</h2><ul><li><a href="/check-undersized-ductwork">How to Check for Undersized HVAC Ductwork</a></li><li><a href="/flexible-duct-sizing-guide">Flexible Duct Sizing: HVAC Field Guide</a></li><li><a href="/return-air-duct-sizing-guide">HVAC Return Air Duct Sizing: Field Guide</a></li><li><a href="/duct-velocity-and-friction-rate">HVAC Duct Velocity and Friction Rate</a></li><li><a href="/sheet-metal-duct-area-takeoff">Sheet-metal duct area and takeoff</a></li></ul>
++</article></div></main>
++<footer>
++    <div class="container foot-row">
++      <div class="brand">
++        <div class="wordmark-media"><img src="wordmark.jpg" width="1584" height="672" loading="lazy" alt="DuctBench"></div>
++
++      </div>
++      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
++        <div>© 2026 DuctBench · All rights reserved</div>
++        <div class="foot-links">
++          <a href="/terms/">Terms &amp; Conditions</a>
++          <a href="/privacy/">Privacy Policy</a>
++        </div>
++      </div>
++      <div><a href="https://apps.apple.com/us/app/ductbench/id6846629318" style="color:var(--accent-soft);font-weight:600">Download on the App Store</a></div>
++    </div>
++  </footer>
++</body></html>
+\ No newline at end of file
+diff --git a/sheet-metal-duct-area-takeoff.html b/sheet-metal-duct-area-takeoff.html
+index 5cc5d9c..b7dc8ad 100644
+--- a/sheet-metal-duct-area-takeoff.html
++++ b/sheet-metal-duct-area-takeoff.html
+@@ -56,7 +56,7 @@
+ <details><summary>Where can I see my credit balance?</summary><p>Open a fitting in Duct Area &amp; Takeoff and look above Job reference. You can also check the Takeoff credits card under Billing.</p></details>
+ <details><summary>What happens when I run out of credits?</summary><p>You can still open, edit, and export your existing takeoff. Pro Single and Team include unlimited new takeoff lines. <a href="/#pricing">Compare DuctBench plans</a>.</p></details>
+ </section>
+-<h2>Related guides</h2>
++<section><h2>Before ordering sheet metal</h2><p>Review the latest duct layout and confirm run lengths, fitting counts, finished dimensions and the shop’s allowances. Separate calculated duct surface area from actual material purchasing quantities: fabrication methods, insulation, seams, nesting and waste can change the order. Verify the final takeoff with the shop before purchasing.</p><p>Before starting the takeoff, use the <a href="/hvac-duct-sizing-calculator">duct sizing calculator</a> and <a href="/round-vs-rectangular-duct-sizing">round vs. rectangular sizing guide</a> to confirm the candidate dimensions and review the <a href="/joist-bay-duct-clearance">clearance guide</a> for fit.</p></section><h2>Related guides</h2>
+ <ul><li><a href="/trunk-and-branch-duct-layout">Trunk and branch duct layout in 2D and 3D</a></li><li><a href="/hvac-duct-sizing-calculator">HVAC duct sizing calculator</a></li><li><a href="/hvac-job-reports">Branded HVAC job reports</a></li></ul>
+ <p>DuctBench is a ductwork planning and field documentation tool. DuctBench is not ACCA-approved. Use approved software for permit-required Manual J load calculations and Manual D duct designs.</p>
+ <p><a class="btn btn-primary" href="https://apps.apple.com/us/app/ductbench/id6846629318">Download on the App Store</a></p>
+diff --git a/sitemap.xml b/sitemap.xml
+index 71773b4..347a770 100644
+--- a/sitemap.xml
++++ b/sitemap.xml
+@@ -1,10 +1,39 @@
+-<?xml version="1.0" encoding="UTF-8"?>
++<?xml version='1.0' encoding='utf-8'?>
+ <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+-  <url><loc>https://ductbench.com/</loc></url>
+-  <url><loc>https://ductbench.com/hvac-duct-sizing-calculator</loc></url>
+-  <url><loc>https://ductbench.com/joist-bay-duct-clearance</loc></url>
+-  <url><loc>https://ductbench.com/trunk-and-branch-duct-layout</loc></url>
+-  <url><loc>https://ductbench.com/hvac-job-reports</loc></url>
+-  <url><loc>https://ductbench.com/sheet-metal-duct-area-takeoff</loc></url>
+-  <url><loc>https://ductbench.com/ductbench-field/sample-job</loc></url>
+-</urlset>
++  <url>
++    <loc>https://ductbench.com/</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/hvac-duct-sizing-calculator</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/joist-bay-duct-clearance</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/trunk-and-branch-duct-layout</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/hvac-job-reports</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/sheet-metal-duct-area-takeoff</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/ductbench-field/sample-job</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/check-undersized-ductwork</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/round-vs-rectangular-duct-sizing</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/flexible-duct-sizing-guide</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/return-air-duct-sizing-guide</loc>
++  </url>
++  <url>
++    <loc>https://ductbench.com/duct-velocity-and-friction-rate</loc>
++  </url>
++</urlset>
+\ No newline at end of file
