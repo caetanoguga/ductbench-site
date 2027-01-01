@@ -1,0 +1,82 @@
+/* Scoped to the homepage feature cards. Preserve all existing navigation and consent behavior. */
+#features .db-feature-split {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  position:relative;
+  aspect-ratio:1.45;
+  overflow:hidden;
+  isolation:isolate;
+  background:#e4eff6;
+}
+#features .db-feature-pane {
+  position:relative;
+  min-width:0;
+  min-height:0;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+#features .db-feature-pane + .db-feature-pane {border-left:1px solid #9bb8ca}
+#features .db-feature-pane img {
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:0;
+  flex:1;
+  max-width:none;
+  object-fit:cover;
+}
+#features .db-feature-fit .db-feature-pane:first-child img {object-position:58% 25%}
+#features .db-feature-fit .db-feature-pane:last-child img {object-position:center}
+#features .db-feature-view-label {
+  flex:none;
+  display:block;
+  padding:7px 5px;
+  text-align:center;
+  font-size:clamp(.64rem,.77vw,.82rem);
+  font-weight:750;
+  line-height:1.2;
+  color:#16394e;
+  background:#dcecf6;
+  border-bottom:1px solid #abc6d5;
+}
+#features .db-feature-fit .db-feature-pane:last-child .db-feature-view-label {
+  background:#0b2844;color:#d7effa;border-color:#31506b;
+}
+#features .db-feature-plan .db-feature-pane {
+  background-color:#e3f0f6;
+  background-image:linear-gradient(#88adbf22 1px,transparent 1px),linear-gradient(90deg,#88adbf22 1px,transparent 1px);
+  background-size:15px 15px;
+}
+#features .db-feature-plan .db-feature-pane img {
+  object-fit:contain;
+  object-position:center;
+}
+#features .db-feature-transition {
+  display:grid;
+  place-items:center;
+  position:absolute;
+  top:54%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  z-index:2;
+  width:25px;
+  height:25px;
+  border-radius:50%;
+  border:2px solid #e8f5fc;
+  background:#145da4;
+  color:white;
+  font-size:16px;
+  line-height:1;
+  font-weight:800;
+  box-shadow:0 2px 6px #0b28442b;
+  pointer-events:none;
+}
+@media (min-width:681px) and (max-width:1050px) {
+  #features .feature-row {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #features .feature-row > .feature-link:last-child {grid-column:1/-1;max-width:calc((100% - 16px)/2);width:100%;justify-self:center}
+}
+@media (max-width:680px) {
+  #features .feature-row {grid-template-columns:minmax(0,1fr)}
+  #features .db-feature-view-label {font-size:.72rem}
+}

@@ -107,6 +107,7 @@
 }
 </style>
 <link rel="stylesheet" href="/ductbench-mobile-layout.css?v=20261231">
+<link rel="stylesheet" href="ductbench-feature-visuals.css?v=20261231">
 </head>
 <body>
 
@@ -140,8 +141,19 @@
 <section id="features" class="paper"><div class="container">
 <h2>From field check to finished layout</h2>
 <div class="feature-row">
-<a class="feature-link" href="hvac-duct-sizing-calculator"><img class="feature-art feature-fit" src="joist-bay-fit-preview.webp" alt="" width="1448" height="1354" loading="lazy"><span class="feature-label"><span aria-hidden="true">◔</span> Duct sizing &amp; fit</span></a>
-<a class="feature-link" href="trunk-and-branch-duct-layout"><img class="feature-art feature-layout" src="layout-detail.webp" alt="Current DuctBench floor plan with duct sizes, runs, and room airflow" loading="lazy"><span class="feature-label"><span aria-hidden="true">▦</span> Room airflow &amp; layout</span></a>
+<a class="feature-link" href="hvac-duct-sizing-calculator">
+<div class="db-feature-split db-feature-fit">
+  <div class="db-feature-pane"><span class="db-feature-view-label">DuctBench fit check</span><img src="joist-bay-fit-preview.webp" alt="Actual DuctBench clearance check showing a round duct that does not fit the opening" loading="lazy"></div>
+  <div class="db-feature-pane"><span class="db-feature-view-label">Engineering illustration</span><img src="ductbench-joist-bay-engineering.png" alt="Illustration of a galvanized round duct and a timber joist opening" loading="lazy"></div>
+</div>
+<span class="feature-label"><span aria-hidden="true">◔</span> Duct sizing &amp; fit</span></a>
+<a class="feature-link" href="trunk-and-branch-duct-layout">
+<div class="db-feature-split db-feature-plan">
+  <div class="db-feature-pane"><span class="db-feature-view-label">2D plan</span><img src="app-floor-plan.webp" alt="Actual DuctBench 2D plan showing room airflow and duct routes" loading="lazy"></div>
+  <div class="db-feature-pane"><span class="db-feature-view-label">3D layout</span><img src="app-3d-preview.webp" alt="Actual DuctBench 3D preview with equipment, metal and flexible ductwork" loading="lazy"></div>
+  <span class="db-feature-transition" aria-hidden="true">→</span>
+</div>
+<span class="feature-label"><span aria-hidden="true">▦</span> Room airflow &amp; layout</span></a>
 <a class="feature-link" href="hvac-job-reports"><img class="feature-art feature-report" src="current-report.webp" alt="Printed DuctBench report pages with a floor plan, joist fit and equipment layout" loading="lazy"><span class="feature-label"><span aria-hidden="true">▤</span> Branded PDF reports</span></a>
 </div>
 <div id="guides" class="guide-panel db-guide-collection">
